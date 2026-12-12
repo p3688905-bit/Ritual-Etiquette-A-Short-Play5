@@ -1,0 +1,1654 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>侍坐之禮 · 古禮小劇場｜禮記・曲禮上</title>
+<meta name="description" content="以可愛古風 SVG 動畫演繹《禮記・曲禮上》：侍坐於君子，君子欠伸，撰杖屨，視日蚤莫，侍坐者請出矣。附配樂、逐句注釋與白話解說。">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/lxgw-wenkai-tc@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-serif-tc@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-serif-tc@5/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-serif-tc@5/900.css">
+<style>
+:root{
+  --paper:#f6ecd7; --paper2:#efe0c0; --cream:#fbf5e6; --ink:#3b2f28; --ink-soft:#6b5a4c;
+  --cinnabar:#c8442c; --cinnabar-deep:#a53522; --gold:#d9a441; --amber:#e8b54a;
+  --celadon:#7fa88b; --celadon-deep:#5d8a6e; --indigo:#4a5f8a; --indigo-deep:#33405f;
+  --plum:#a05a78; --dusk:#e8875a; --night:#2a3450;
+  --success:#5d8a6e; --warning:#d9a441; --danger:#c8442c; --info:#4a5f8a;
+  --kai:'LXGW WenKai TC','Noto Serif TC',serif;
+  --serif:'Noto Serif TC',serif;
+  --nav-h:74px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:var(--serif); color:var(--ink); background:var(--paper);
+  background-image:
+    radial-gradient(900px 520px at 8% -4%, rgba(127,168,139,.20), transparent 62%),
+    radial-gradient(820px 500px at 96% 6%, rgba(232,181,74,.24), transparent 60%),
+    radial-gradient(760px 560px at 88% 82%, rgba(160,90,120,.13), transparent 62%),
+    radial-gradient(700px 520px at 4% 68%, rgba(232,135,90,.15), transparent 60%);
+  background-attachment:fixed;
+  overflow-x:hidden; line-height:1.7;
+}
+body::after{
+  content:""; position:fixed; inset:0; z-index:64; pointer-events:none; opacity:.055; mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+::selection{background:var(--cinnabar);color:var(--cream)}
+::-webkit-scrollbar{width:12px;height:10px}
+::-webkit-scrollbar-track{background:var(--paper2)}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,var(--cinnabar),var(--gold));border-radius:8px;border:3px solid var(--paper2)}
+::-webkit-scrollbar-thumb:hover{background:linear-gradient(180deg,var(--gold),var(--cinnabar))}
+*{scrollbar-width:thin;scrollbar-color:var(--cinnabar) var(--paper2)}
+button{font-family:inherit;cursor:pointer}
+input,select{font-family:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+#bgDrift{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+#bgDrift::before,#bgDrift::after{content:"";position:absolute;width:56vmax;height:56vmax;border-radius:50%;filter:blur(70px);opacity:.5}
+#bgDrift::before{left:-16vmax;top:-18vmax;background:radial-gradient(circle,rgba(232,181,74,.30),rgba(127,168,139,.14) 55%,transparent 72%);animation:driftA 30s ease-in-out infinite alternate}
+#bgDrift::after{right:-18vmax;bottom:-20vmax;background:radial-gradient(circle,rgba(200,68,44,.16),rgba(74,95,138,.14) 55%,transparent 72%);animation:driftB 36s ease-in-out infinite alternate}
+@keyframes driftA{from{transform:translate(0,0) scale(1)}to{transform:translate(9vmax,7vmax) scale(1.12)}}
+@keyframes driftB{from{transform:translate(0,0) scale(1.06)}to{transform:translate(-8vmax,-6vmax) scale(.94)}}
+#petals{position:fixed;inset:0;z-index:40;pointer-events:none}
+main{position:relative;z-index:1}
+section{scroll-margin-top:calc(var(--nav-h) + 18px)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+/* ---------- nav ---------- */
+#topNav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(246,236,215,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:2px solid rgba(217,164,65,.55)}
+.nav-in{max-width:1180px;margin:0 auto;padding:10px 22px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand-seal{width:42px;height:42px;border-radius:9px;background:linear-gradient(140deg,#d9542f,var(--cinnabar) 60%,var(--cinnabar-deep));color:var(--cream);display:grid;place-items:center;font-family:var(--kai);font-size:24px;box-shadow:0 3px 8px rgba(165,53,34,.4);border:2px solid rgba(232,181,74,.8);transform:rotate(-4deg)}
+.brand b{font-family:var(--kai);font-size:21px;font-weight:400;letter-spacing:2px}
+.brand small{display:block;font-size:11px;color:var(--ink-soft);letter-spacing:3px}
+.nav-links{display:flex;gap:6px;margin-left:auto}
+.nav-links a{position:relative;text-decoration:none;color:var(--ink);font-weight:600;font-size:15px;padding:8px 14px;border-radius:999px;transition:.25s;letter-spacing:1px;white-space:nowrap}
+.nav-links a:hover{background:rgba(217,164,65,.22)}
+.nav-links a.on{background:var(--cinnabar);color:var(--cream);box-shadow:0 3px 10px rgba(200,68,44,.35)}
+.music-btn{display:inline-flex;align-items:center;gap:7px;border:2px solid var(--gold);background:var(--cream);color:var(--ink);border-radius:999px;padding:7px 14px;font-weight:600;font-size:14px;transition:.25s;letter-spacing:1px}
+.music-btn:hover{transform:translateY(-1px);box-shadow:0 4px 10px rgba(217,164,65,.35)}
+.music-btn.off{opacity:.65;border-color:var(--ink-soft)}
+.music-btn svg{width:17px;height:17px}
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:999px;padding:13px 26px;font-weight:600;font-size:16px;letter-spacing:2px;text-decoration:none;transition:.25s;position:relative;overflow:hidden;border:2px solid transparent}
+.btn-p{background:linear-gradient(135deg,#d9542f,var(--cinnabar) 55%,var(--cinnabar-deep));color:var(--cream);border-color:var(--amber);box-shadow:0 6px 18px rgba(200,68,44,.35)}
+.btn-p:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(200,68,44,.45)}
+.btn-p::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,244,214,.5),transparent);transform:skewX(-20deg);transition:left .5s}
+.btn-p:hover::after{left:130%}
+.btn-g{background:var(--cream);color:var(--ink);border-color:rgba(59,47,40,.35)}
+.btn-g:hover{border-color:var(--cinnabar);color:var(--cinnabar);transform:translateY(-2px)}
+.btn:active{transform:scale(.96)}
+.btn svg{width:18px;height:18px;flex:none}
+/* ---------- hero ---------- */
+#hero{min-height:calc(100vh - var(--nav-h));display:flex;align-items:center;padding:calc(var(--nav-h) + 34px) 0 40px;position:relative}
+.hero-grid{display:grid;grid-template-columns:1.04fr .96fr;gap:36px;align-items:center;width:100%}
+.hero-chip{display:inline-flex;align-items:center;gap:8px;background:rgba(127,168,139,.18);border:1.5px solid var(--celadon);color:var(--celadon-deep);border-radius:999px;padding:5px 15px;font-size:13.5px;font-weight:600;letter-spacing:3px}
+.hero-chip i{width:8px;height:8px;border-radius:50%;background:var(--celadon-deep);display:inline-block;animation:pulseDot 2s infinite}
+@keyframes pulseDot{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.5);opacity:.5}}
+h1.hero-title{font-family:var(--kai);font-weight:400;font-size:clamp(46px,7vw,86px);line-height:1.15;margin:16px 0 6px;letter-spacing:6px}
+h1.hero-title em{font-style:normal;color:var(--cinnabar);position:relative}
+h1.hero-title em::after{content:"";position:absolute;left:2%;bottom:6px;width:96%;height:12px;background:rgba(232,181,74,.4);z-index:-1;border-radius:6px}
+.hero-sub{font-family:var(--kai);font-size:clamp(19px,2.4vw,25px);color:var(--ink-soft);letter-spacing:3px;margin-bottom:14px}
+.hero-quote{font-family:var(--kai);font-size:16.5px;color:var(--ink-soft);border-left:4px solid var(--gold);padding:6px 0 6px 14px;margin:0 0 22px;background:linear-gradient(90deg,rgba(217,164,65,.12),transparent 70%);border-radius:0 10px 10px 0;letter-spacing:1px}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:22px}
+.hero-stats{display:flex;gap:9px;flex-wrap:wrap}
+.stat-chip{font-size:13px;font-weight:600;letter-spacing:2px;color:var(--ink-soft);background:var(--cream);border:1.5px solid rgba(217,164,65,.6);padding:5px 13px;border-radius:999px}
+.stat-chip b{color:var(--cinnabar)}
+.hero-art{position:relative;will-change:transform}
+.hero-art svg{width:100%;max-width:520px;display:block;margin:0 auto;filter:drop-shadow(0 18px 30px rgba(122,90,58,.28))}
+.float-a{animation:floaty 5s ease-in-out infinite}
+.float-b{animation:floaty 6.4s ease-in-out infinite reverse}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.scroll-hint{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);color:var(--ink-soft);font-size:12.5px;letter-spacing:4px;display:flex;flex-direction:column;align-items:center;gap:4px}
+.scroll-hint span{width:2px;height:26px;background:linear-gradient(180deg,var(--gold),transparent);display:block;animation:hintDrop 1.8s infinite}
+@keyframes hintDrop{0%{transform:scaleY(0);transform-origin:top}55%{transform:scaleY(1);transform-origin:top}100%{transform:scaleY(0);transform-origin:bottom}}
+/* ---------- section headers & dividers ---------- */
+.divider{display:block;width:100%;height:34px;color:rgba(217,164,65,.5);margin:6px 0}
+.sec{padding:64px 0 72px;position:relative}
+.sec-head{display:flex;align-items:flex-end;gap:18px;margin-bottom:30px;flex-wrap:wrap}
+.sec-num{width:56px;height:56px;flex:none;border-radius:12px;background:linear-gradient(140deg,#d9542f,var(--cinnabar) 60%,var(--cinnabar-deep));color:var(--cream);display:grid;place-items:center;font-family:var(--kai);font-size:30px;transform:rotate(-4deg);border:2px solid rgba(232,181,74,.85);box-shadow:0 5px 14px rgba(165,53,34,.35)}
+.sec-head h2{font-family:var(--kai);font-weight:400;font-size:clamp(30px,4vw,44px);letter-spacing:5px;line-height:1.2}
+.sec-head .sec-sub{width:100%;color:var(--ink-soft);font-size:15.5px;letter-spacing:1.5px;margin-top:2px}
+.time-chip{margin-left:auto;font-size:13px;font-weight:600;letter-spacing:2px;color:var(--celadon-deep);border:1.5px dashed var(--celadon);border-radius:999px;padding:5px 14px;background:rgba(127,168,139,.12);white-space:nowrap}
+/* ---------- story ---------- */
+#story{background:linear-gradient(180deg,transparent,rgba(239,224,192,.55) 30%,rgba(239,224,192,.55) 80%,transparent)}
+.story-grid{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:24px;align-items:start}
+.stage-wrap{position:relative;border-radius:22px;overflow:hidden;border:3px solid #d9b877;background:#f6ead0;box-shadow:0 22px 48px rgba(122,90,58,.3)}
+#stageSvg{display:block;width:100%;height:auto;--spd:1}
+.stage-tag{position:absolute;top:12px;left:12px;z-index:4;background:rgba(59,47,40,.82);color:var(--cream);border:1.5px solid rgba(232,181,74,.7);border-radius:999px;padding:5px 15px;font-size:13.5px;letter-spacing:2px;font-weight:600;backdrop-filter:blur(4px)}
+.stage-count{position:absolute;top:12px;right:12px;z-index:4;background:rgba(251,245,230,.85);color:var(--ink);border:1.5px solid rgba(217,164,65,.7);border-radius:999px;padding:5px 13px;font-size:12.5px;letter-spacing:2px;font-weight:600}
+.sub-box{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);z-index:4;width:min(92%,780px);background:rgba(43,32,26,.84);border:1.5px solid rgba(232,181,74,.65);border-radius:16px;padding:10px 20px 12px;text-align:center;backdrop-filter:blur(5px);pointer-events:none;transition:opacity .3s}
+.no-subs .sub-box{opacity:0}
+.sub-box.pop{animation:subIn .6s cubic-bezier(.2,1.2,.4,1)}
+@keyframes subIn{from{opacity:0;transform:translateX(-50%) translateY(12px)}to{opacity:1;transform:translateX(-50%) translateY(0)}}
+.sub-o{font-family:var(--kai);color:var(--amber);font-size:clamp(16px,2.2vw,21px);letter-spacing:3px}
+.sub-v{color:#f3e9d2;font-size:clamp(12.5px,1.6vw,15px);letter-spacing:1px;margin-top:2px}
+.poster,.end-card{position:absolute;inset:0;z-index:6;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;background:radial-gradient(circle at 50% 42%,rgba(246,236,215,.62),rgba(59,47,40,.5));backdrop-filter:blur(3px);transition:opacity .5s,visibility .5s}
+.poster.hide,.end-card{opacity:0;visibility:hidden;pointer-events:none}
+.end-card.show{opacity:1;visibility:visible;pointer-events:auto}
+.poster-btn{width:104px;height:104px;border-radius:50%;border:3px solid var(--amber);background:linear-gradient(140deg,#d9542f,var(--cinnabar) 60%,var(--cinnabar-deep));color:var(--cream);display:grid;place-items:center;box-shadow:0 12px 30px rgba(165,53,34,.5);transition:.25s;position:relative}
+.poster-btn:hover{transform:scale(1.07)}
+.poster-btn svg{width:42px;height:42px;margin-left:6px}
+.poster-btn::before,.poster-btn::after{content:"";position:absolute;inset:-3px;border-radius:50%;border:2px solid rgba(232,181,74,.75);animation:ringPulse 2.2s ease-out infinite}
+.poster-btn::after{animation-delay:1.1s}
+@keyframes ringPulse{from{transform:scale(1);opacity:.9}to{transform:scale(1.65);opacity:0}}
+.poster p{font-family:var(--kai);font-size:21px;letter-spacing:4px;color:var(--cream);background:rgba(59,47,40,.72);padding:6px 20px;border-radius:999px;border:1.5px solid rgba(232,181,74,.6)}
+.end-inner{background:var(--cream);border:3px solid var(--gold);border-radius:20px;padding:26px 34px;text-align:center;box-shadow:0 18px 40px rgba(43,32,26,.4);max-width:420px;margin:0 16px}
+.end-inner .end-seal-txt{font-family:var(--kai);font-size:34px;color:var(--cinnabar);letter-spacing:6px}
+.end-inner p{color:var(--ink-soft);font-size:15px;margin:6px 0 16px}
+.end-btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+/* controls */
+.controls{margin-top:16px;display:flex;flex-direction:column;gap:12px}
+.ctl-row{display:flex;gap:12px;flex-wrap:wrap;align-items:stretch}
+.ctl-group{display:flex;align-items:center;gap:9px;background:var(--cream);border:2px solid rgba(217,164,65,.55);border-radius:16px;padding:8px 12px}
+.tbtn{width:44px;height:44px;border-radius:50%;border:2px solid rgba(59,47,40,.3);background:var(--paper);color:var(--ink);display:grid;place-items:center;transition:.2s}
+.tbtn:hover:not(:disabled){border-color:var(--cinnabar);color:var(--cinnabar);transform:translateY(-2px)}
+.tbtn:disabled{opacity:.35;cursor:not-allowed}
+.tbtn svg{width:19px;height:19px}
+.tbtn.play{width:56px;height:56px;background:linear-gradient(140deg,#d9542f,var(--cinnabar) 60%,var(--cinnabar-deep));border-color:var(--amber);color:var(--cream);position:relative;box-shadow:0 5px 14px rgba(200,68,44,.4)}
+.tbtn.play:hover{color:var(--cream);transform:scale(1.06)}
+.tbtn.play svg{width:23px;height:23px}
+.play-ring{position:absolute;inset:-7px;transform:rotate(-90deg)}
+.play-ring circle{fill:none;stroke:var(--gold);stroke-width:3;stroke-linecap:round;stroke-dasharray:194.8;stroke-dashoffset:194.8;opacity:.9}
+.time-lbl{font-size:13px;font-weight:600;color:var(--ink-soft);letter-spacing:1px;min-width:96px;text-align:center}
+.timeline{flex:1;display:flex;gap:8px;min-width:260px}
+.tl-chip{flex:1;border:2px solid rgba(217,164,65,.55);background:var(--cream);border-radius:14px;padding:7px 6px 8px;display:flex;flex-direction:column;align-items:center;gap:4px;transition:.2s;min-width:0}
+.tl-chip:hover{transform:translateY(-2px);border-color:var(--cinnabar)}
+.tl-chip .tl-num{font-family:var(--kai);font-size:15px;color:var(--ink-soft)}
+.tl-chip .tl-name{font-size:12.5px;font-weight:600;letter-spacing:1px;white-space:nowrap}
+.tl-chip .tl-track{width:86%;height:4px;border-radius:4px;background:rgba(59,47,40,.12);overflow:hidden}
+.tl-chip .tl-fill{height:100%;width:0%;background:linear-gradient(90deg,var(--gold),var(--cinnabar));border-radius:4px}
+.tl-chip.on{border-color:var(--cinnabar);background:#fff;box-shadow:0 5px 14px rgba(200,68,44,.22)}
+.tl-chip.on .tl-num{color:var(--cinnabar)}
+.ctl-label{font-size:13px;font-weight:600;letter-spacing:2px;color:var(--ink-soft)}
+select.paper-sel{border:2px solid rgba(217,164,65,.6);background:var(--paper);color:var(--ink);border-radius:10px;padding:6px 10px;font-weight:600;font-size:14px}
+.switch{position:relative;display:inline-block;width:44px;height:24px;flex:none}
+.switch input{opacity:0;width:0;height:0}
+.switch i{position:absolute;inset:0;border-radius:999px;background:rgba(59,47,40,.25);transition:.25s;border:1.5px solid rgba(59,47,40,.2)}
+.switch i::before{content:"";position:absolute;left:3px;top:2.5px;width:15px;height:15px;border-radius:50%;background:var(--cream);transition:.25s;box-shadow:0 1px 3px rgba(0,0,0,.3)}
+.switch input:checked + i{background:var(--celadon-deep);border-color:var(--celadon-deep)}
+.switch input:checked + i::before{transform:translateX(19px)}
+input[type=range].vol{-webkit-appearance:none;appearance:none;width:96px;height:6px;border-radius:6px;background:linear-gradient(90deg,var(--celadon-deep),var(--gold));outline-offset:4px}
+input[type=range].vol::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:17px;height:17px;border-radius:50%;background:var(--cinnabar);border:2.5px solid var(--cream);box-shadow:0 1px 4px rgba(0,0,0,.35);cursor:pointer}
+input[type=range].vol::-moz-range-thumb{width:15px;height:15px;border-radius:50%;background:var(--cinnabar);border:2.5px solid var(--cream);cursor:pointer}
+/* narrator */
+.narrator{position:sticky;top:calc(var(--nav-h) + 16px);background:var(--cream);border:2.5px solid #d9b877;border-radius:20px;padding:20px 20px 18px;box-shadow:0 14px 30px rgba(122,90,58,.2)}
+.narrator::before{content:"說書";position:absolute;top:-13px;right:18px;background:var(--cinnabar);color:var(--cream);font-family:var(--kai);font-size:14px;letter-spacing:3px;padding:3px 12px;border-radius:8px;transform:rotate(3deg);border:1.5px solid var(--amber)}
+.nar-head{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.nar-head svg{width:52px;height:52px;flex:none}
+.nar-head b{font-family:var(--kai);font-size:19px;font-weight:400;letter-spacing:2px;display:block}
+.nar-head small{color:var(--ink-soft);font-size:12px;letter-spacing:2px}
+.nar-scene{font-size:12.5px;font-weight:600;color:var(--celadon-deep);letter-spacing:2px;background:rgba(127,168,139,.15);border-radius:8px;padding:3px 10px;display:inline-block;margin-bottom:8px}
+.nar-o{font-family:var(--kai);font-size:26px;color:var(--cinnabar);letter-spacing:3px;line-height:1.5;margin-bottom:8px}
+.nar-v{font-size:15.5px;color:var(--ink);min-height:118px;line-height:1.95}
+.nar-v .caret{display:inline-block;width:9px;height:17px;background:var(--gold);margin-left:2px;vertical-align:-2px;animation:caretBlink .8s steps(1) infinite;border-radius:2px}
+@keyframes caretBlink{50%{opacity:0}}
+.nar-tip{margin-top:12px;font-size:13.5px;color:var(--ink-soft);background:rgba(217,164,65,.14);border-left:4px solid var(--gold);border-radius:0 10px 10px 0;padding:8px 12px;line-height:1.7}
+.nar-tip b{color:var(--cinnabar);letter-spacing:1px}
+.nar-link{margin-top:14px;width:100%;padding:10px 14px;font-size:14px;letter-spacing:2px}
+/* ---------- classic ---------- */
+#classic{background:radial-gradient(760px 420px at 85% 12%,rgba(232,181,74,.18),transparent 65%)}
+.classic-grid{display:grid;grid-template-columns:minmax(0,1fr) 372px;gap:26px;align-items:start}
+.scroll-board{background:var(--cream);border:2.5px solid #d9b877;border-radius:20px;padding:26px 20px 22px;box-shadow:0 14px 30px rgba(122,90,58,.18);position:relative}
+.rod{height:16px;border-radius:9px;background:linear-gradient(180deg,#a06c44,#7d5232);border:2px solid #5e3d24;position:relative;margin:0 -6px}
+.rod::before,.rod::after{content:"";position:absolute;top:-3px;width:20px;height:18px;border-radius:6px;background:linear-gradient(180deg,var(--amber),var(--gold));border:2px solid #b8862f}
+.rod::before{left:-12px}.rod::after{right:-12px}
+.quote-cols{display:flex;flex-direction:row-reverse;justify-content:center;gap:13px;padding:20px 4px;overflow-x:auto}
+.quote-cols::-webkit-scrollbar{height:8px}
+.q-col{writing-mode:vertical-rl;font-family:var(--kai);font-size:clamp(21px,2.3vw,27px);letter-spacing:8px;color:var(--ink);background:var(--paper);border:2px solid rgba(217,164,65,.5);border-radius:12px;padding:20px 11px;height:342px;transition:.25s;position:relative;flex:none;line-height:1.5}
+.q-col:hover{transform:translateY(-5px);border-color:var(--cinnabar);box-shadow:0 10px 20px rgba(200,68,44,.16)}
+.q-col.on{background:#fff;border-color:var(--cinnabar);color:var(--cinnabar-deep);box-shadow:0 10px 22px rgba(200,68,44,.22)}
+.q-col.on::after{content:"";position:absolute;top:8px;right:8px;width:11px;height:11px;border-radius:3px;background:var(--cinnabar);transform:rotate(45deg)}
+.q-hint{text-align:center;color:var(--ink-soft);font-size:13px;letter-spacing:2px;margin-top:12px}
+.q-actions{display:flex;justify-content:center;gap:10px;margin-top:12px;flex-wrap:wrap}
+.q-actions .btn{padding:9px 18px;font-size:14px}
+.ann-card{position:sticky;top:calc(var(--nav-h) + 16px);background:var(--cream);border:2.5px solid #d9b877;border-radius:20px;padding:22px;box-shadow:0 14px 30px rgba(122,90,58,.2)}
+.ann-top{display:flex;align-items:center;gap:14px;margin-bottom:10px}
+.ann-icon{width:66px;height:66px;flex:none;border-radius:16px;background:rgba(217,164,65,.16);border:2px solid rgba(217,164,65,.55);display:grid;place-items:center}
+.ann-icon svg{width:46px;height:46px}
+.ann-title{font-family:var(--kai);font-size:31px;color:var(--cinnabar);letter-spacing:3px;line-height:1.2}
+.ann-zh{font-size:13px;color:var(--ink-soft);letter-spacing:2px}
+.ann-mean{font-size:17.5px;font-weight:600;line-height:1.8;margin:8px 0 6px}
+.ann-detail{font-size:14.5px;color:var(--ink-soft);line-height:1.85}
+.ann-scene{margin-top:16px;width:100%;padding:10px;font-size:14.5px;letter-spacing:2px}
+.tj-chips{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
+.tj-chip{font-family:var(--kai);font-size:16px;background:rgba(74,95,138,.1);border:1.5px solid var(--indigo);color:var(--indigo);border-radius:999px;padding:4px 14px;letter-spacing:2px}
+.src-note{margin-top:14px;font-size:12.5px;color:var(--ink-soft);border-top:1.5px dashed rgba(217,164,65,.6);padding-top:10px;line-height:1.8}
+/* ---------- meaning ---------- */
+#meaning{background:linear-gradient(180deg,transparent,rgba(127,168,139,.14) 24%,rgba(127,168,139,.14) 82%,transparent)}
+.mean-grid{display:grid;grid-template-columns:392px minmax(0,1fr);gap:26px;align-items:start}
+.mean-left{position:sticky;top:calc(var(--nav-h) + 16px);display:flex;flex-direction:column;gap:18px}
+.trans-card{background:var(--cream);border:2.5px solid #d9b877;border-left:8px solid var(--cinnabar);border-radius:20px;padding:24px 24px 22px;box-shadow:0 14px 30px rgba(122,90,58,.2);position:relative}
+.trans-card::before{content:"白話";position:absolute;top:-14px;right:20px;background:var(--cinnabar);color:var(--cream);font-family:var(--kai);font-size:15px;letter-spacing:4px;padding:4px 13px;border-radius:9px;transform:rotate(3deg);border:1.5px solid var(--amber)}
+.trans-card h3{font-family:var(--kai);font-size:24px;font-weight:400;letter-spacing:3px;margin-bottom:10px;color:var(--celadon-deep)}
+.trans-card p{font-size:17.5px;line-height:2.1;letter-spacing:.5px}
+.trans-card p b{color:var(--cinnabar)}
+.fact-card{background:rgba(74,95,138,.08);border:2px dashed var(--indigo);border-radius:18px;padding:18px 20px}
+.fact-card h4{font-family:var(--kai);font-size:19px;font-weight:400;color:var(--indigo);letter-spacing:2px;margin-bottom:8px}
+.fact-card p{font-size:14px;color:var(--ink-soft);line-height:1.9}
+.insight{display:flex;gap:16px;background:var(--cream);border:2px solid rgba(217,164,65,.55);border-radius:18px;padding:18px 20px;margin-bottom:16px;transition:.25s}
+.insight:hover{transform:translateY(-4px);box-shadow:0 12px 26px rgba(122,90,58,.2);border-color:var(--gold)}
+.insight .ins-icon{width:64px;height:64px;flex:none;border-radius:14px;display:grid;place-items:center;border:2px solid}
+.insight .ins-icon svg{width:46px;height:46px}
+.insight h4{font-family:var(--kai);font-size:22px;font-weight:400;letter-spacing:2px;margin-bottom:4px}
+.insight p{font-size:14.5px;color:var(--ink-soft);line-height:1.85}
+.ins-1 .ins-icon{background:rgba(200,68,44,.1);border-color:rgba(200,68,44,.5)}
+.ins-1 h4{color:var(--cinnabar)}
+.ins-2 .ins-icon{background:rgba(217,164,65,.14);border-color:rgba(217,164,65,.6)}
+.ins-2 h4{color:#a97b1f}
+.ins-3 .ins-icon{background:rgba(127,168,139,.16);border-color:var(--celadon)}
+.ins-3 h4{color:var(--celadon-deep)}
+.modern-card{background:var(--cream);border:2px solid rgba(217,164,65,.55);border-radius:18px;padding:20px 22px}
+.modern-card h4{font-family:var(--kai);font-size:22px;font-weight:400;letter-spacing:3px;margin-bottom:14px;color:var(--indigo)}
+.mod-row{display:grid;grid-template-columns:1fr 34px 1fr;gap:10px;align-items:center;padding:11px 0;border-top:1.5px dashed rgba(217,164,65,.5);font-size:14.5px}
+.mod-row:first-of-type{border-top:none}
+.mod-old{font-family:var(--kai);font-size:17px;color:var(--cinnabar);letter-spacing:1px}
+.mod-old small,.mod-new small{display:block;font-family:var(--serif);font-size:12px;color:var(--ink-soft);letter-spacing:2px;margin-bottom:2px}
+.mod-arrow{color:var(--gold);font-size:20px;text-align:center;font-weight:900}
+.mod-new{color:var(--ink)}
+/* ---------- quiz ---------- */
+#quiz{background:linear-gradient(180deg,#33405f,#2a3450 70%,#252e47);color:#f3e9d2;position:relative;overflow:hidden}
+#quiz::before{content:"";position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(2px 2px at 12% 18%,rgba(251,245,230,.8),transparent 60%),radial-gradient(1.6px 1.6px at 32% 8%,rgba(251,245,230,.6),transparent 60%),radial-gradient(2px 2px at 58% 14%,rgba(232,181,74,.8),transparent 60%),radial-gradient(1.5px 1.5px at 76% 26%,rgba(251,245,230,.55),transparent 60%),radial-gradient(2px 2px at 90% 10%,rgba(251,245,230,.7),transparent 60%),radial-gradient(1.6px 1.6px at 44% 30%,rgba(232,181,74,.5),transparent 60%),radial-gradient(1.5px 1.5px at 6% 44%,rgba(251,245,230,.4),transparent 60%),radial-gradient(2px 2px at 94% 52%,rgba(251,245,230,.4),transparent 60%);animation:starTw 4s ease-in-out infinite alternate}
+@keyframes starTw{from{opacity:.55}to{opacity:1}}
+#quiz .sec-num{box-shadow:0 5px 16px rgba(0,0,0,.4)}
+#quiz .sec-sub{color:#c8bfa8}
+#quiz .time-chip{color:var(--amber);border-color:rgba(232,181,74,.7);background:rgba(232,181,74,.1)}
+.quiz-shell{position:relative;max-width:760px;margin:0 auto}
+.quiz-dots{display:flex;gap:9px;justify-content:center;margin-bottom:18px}
+.qdot{width:13px;height:13px;border-radius:50%;border:2px solid rgba(232,181,74,.75);background:transparent;transition:.3s}
+.qdot.done{background:var(--celadon)}
+.qdot.bad{background:var(--cinnabar)}
+.qdot.cur{background:var(--amber);transform:scale(1.3)}
+.quiz-card{background:var(--cream);color:var(--ink);border:3px solid var(--gold);border-radius:22px;padding:26px 28px;box-shadow:0 22px 50px rgba(0,0,0,.4)}
+.quiz-q{font-family:var(--kai);font-size:clamp(20px,2.6vw,26px);letter-spacing:2px;line-height:1.6;margin-bottom:18px}
+.quiz-q .qno{color:var(--cinnabar);margin-right:8px}
+.quiz-opts{display:flex;flex-direction:column;gap:10px}
+.qopt{text-align:left;border:2px solid rgba(59,47,40,.25);background:var(--paper);border-radius:14px;padding:12px 16px;font-size:16px;font-weight:600;letter-spacing:1px;transition:.2s;display:flex;align-items:center;gap:12px;color:var(--ink)}
+.qopt .opt-tag{width:28px;height:28px;flex:none;border-radius:8px;background:rgba(217,164,65,.25);border:1.5px solid var(--gold);display:grid;place-items:center;font-family:var(--kai);font-size:15px;color:#a97b1f}
+.qopt:hover:not(:disabled){border-color:var(--gold);transform:translateX(5px);background:#fff}
+.qopt:disabled{cursor:default}
+.qopt.right{background:rgba(127,168,139,.22);border-color:var(--celadon-deep);color:var(--celadon-deep)}
+.qopt.right .opt-tag{background:var(--celadon-deep);color:var(--cream);border-color:var(--celadon-deep)}
+.qopt.wrong{background:rgba(200,68,44,.12);border-color:var(--cinnabar);color:var(--cinnabar-deep);animation:shakeX .4s}
+.qopt.wrong .opt-tag{background:var(--cinnabar);color:var(--cream);border-color:var(--cinnabar)}
+.qopt.dim{opacity:.5}
+@keyframes shakeX{0%,100%{transform:translateX(0)}25%{transform:translateX(-7px)}50%{transform:translateX(6px)}75%{transform:translateX(-4px)}}
+.quiz-why{margin-top:16px;background:rgba(217,164,65,.15);border-left:5px solid var(--gold);border-radius:0 12px 12px 0;padding:11px 15px;font-size:14.5px;color:var(--ink-soft);line-height:1.8;display:none}
+.quiz-why.show{display:block;animation:whyIn .4s}
+@keyframes whyIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.quiz-why b{color:var(--cinnabar)}
+.quiz-next{margin-top:16px;display:none;width:100%}
+.quiz-next.show{display:inline-flex}
+.quiz-final{text-align:center;padding:12px 4px 4px}
+.quiz-final .big-seal{width:110px;height:110px;margin:0 auto 14px;border-radius:18px;background:linear-gradient(140deg,#d9542f,var(--cinnabar) 60%,var(--cinnabar-deep));border:3px solid var(--amber);color:var(--cream);display:grid;place-items:center;font-family:var(--kai);font-size:30px;line-height:1.25;letter-spacing:2px;transform:rotate(-6deg);box-shadow:0 12px 28px rgba(165,53,34,.45);animation:stampQ .7s cubic-bezier(.2,1.5,.4,1)}
+@keyframes stampQ{from{transform:rotate(-16deg) scale(2);opacity:0}to{transform:rotate(-6deg) scale(1);opacity:1}}
+.quiz-final h3{font-family:var(--kai);font-size:32px;font-weight:400;color:var(--cinnabar);letter-spacing:4px}
+.quiz-final .score-line{font-size:17px;font-weight:600;margin:6px 0 4px}
+.quiz-final p{color:var(--ink-soft);font-size:15px;margin-bottom:18px}
+.quiz-final .end-btns{justify-content:center}
+/* ---------- footer ---------- */
+footer{background:#2a2118;color:#e9dcc3;position:relative;z-index:1}
+footer .divider{color:#2a2118;margin-top:-33px;position:relative;z-index:2}
+.foot-in{max-width:1180px;margin:0 auto;padding:40px 22px 30px;display:flex;gap:26px;flex-wrap:wrap;align-items:flex-start}
+.foot-brand{display:flex;gap:12px;align-items:center}
+.foot-brand .brand-seal{transform:rotate(-4deg)}
+.foot-brand b{font-family:var(--kai);font-size:22px;font-weight:400;letter-spacing:3px}
+.foot-brand small{display:block;color:#b7a687;font-size:12px;letter-spacing:2px}
+.foot-quote{font-family:var(--kai);color:#cdbd9d;font-size:15px;letter-spacing:2px;max-width:460px;line-height:2}
+.foot-meta{margin-left:auto;text-align:right;font-size:13px;color:#b7a687;line-height:2}
+.foot-meta .tj-chip{background:rgba(232,181,74,.12);border-color:rgba(232,181,74,.6);color:var(--amber);font-size:14px}
+.foot-base{border-top:1px solid rgba(232,181,74,.25);text-align:center;padding:16px;font-size:12.5px;color:#9c8d70;letter-spacing:2px}
+#btnTop{position:fixed;right:20px;bottom:20px;z-index:55;width:50px;height:50px;border-radius:12px;background:linear-gradient(140deg,#d9542f,var(--cinnabar) 60%,var(--cinnabar-deep));color:var(--cream);border:2px solid var(--amber);font-family:var(--kai);font-size:21px;box-shadow:0 8px 20px rgba(165,53,34,.45);opacity:0;visibility:hidden;transform:translateY(14px) rotate(-4deg);transition:.35s}
+#btnTop.show{opacity:1;visibility:visible;transform:translateY(0) rotate(-4deg)}
+#btnTop:hover{transform:translateY(-3px) rotate(-4deg)}
+#toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%) translateY(20px);z-index:80;background:var(--cream);color:var(--ink);border:2px solid var(--cinnabar);border-radius:999px;padding:10px 24px;font-weight:600;font-size:14.5px;letter-spacing:2px;box-shadow:0 10px 26px rgba(43,32,26,.3);opacity:0;visibility:hidden;transition:.35s}
+#toast.show{opacity:1;visibility:visible;transform:translateX(-50%) translateY(0)}
+/* ---------- reveal ---------- */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.3,1),transform .8s cubic-bezier(.2,.7,.3,1)}
+.reveal.in{opacity:1;transform:none}
+/* ---------- responsive ---------- */
+@media (max-width:1020px){
+  .story-grid,.classic-grid,.mean-grid{grid-template-columns:1fr}
+  .narrator,.ann-card,.mean-left{position:static}
+  .hero-grid{grid-template-columns:1fr;gap:20px}
+  .hero-art{max-width:440px;margin:0 auto}
+  #hero{min-height:0;padding-bottom:56px}
+  .scroll-hint{display:none}
+  .nar-v{min-height:0}
+}
+@media (max-width:720px){
+  :root{--nav-h:118px}
+  .nav-in{gap:8px}
+  .nav-links{order:3;width:100%;overflow-x:auto;padding-bottom:4px;margin-left:0}
+  .nav-links::-webkit-scrollbar{height:6px}
+  .nav-links a{font-size:14px;padding:6px 12px}
+  .music-btn{margin-left:auto}
+  .sec{padding:46px 0 54px}
+  .q-col{height:296px;font-size:21px;letter-spacing:6px}
+  .quote-cols{justify-content:flex-start}
+  .time-lbl{min-width:0}
+  .timeline{min-width:100%;order:5}
+  .tl-chip .tl-name{font-size:11px}
+  .mod-row{grid-template-columns:1fr;gap:4px}
+  .mod-arrow{transform:rotate(90deg)}
+  .foot-meta{margin-left:0;text-align:left}
+  .stage-tag{font-size:11.5px;padding:4px 10px}
+  .stage-count{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  #bgDrift::before,#bgDrift::after,.float-a,.float-b{animation:none}
+}
+</style>
+</head>
+<body>
+<style>
+/* ================= STAGE SCENE SYSTEM ================= */
+#stageSvg *{transform-box:fill-box}
+#stageSvg .el-eyes-squeeze,#stageSvg .el-yawn,#stageSvg .el-tear,#stageSvg .el-yawn-txt,#stageSvg .stretch-lines,
+#stageSvg .st-eyes-happy,#stageSvg .st-mouth-o,#stageSvg .st-sweat,#stageSvg .cat-z,
+#stageSvg .cane-glow,#stageSvg .shoe-glow,#stageSvg .sky-dusk,#stageSvg .birds,
+#stageSvg .light-beam,#stageSvg .dusk-tint,#stageSvg .stud-stand,
+#stageSvg .bub-elder-tea,#stageSvg .bub-stud-thanks,#stageSvg .bub-q,#stageSvg .bub-ex,#stageSvg .bub-stud-bye,#stageSvg .bub-elder-bye,
+#stageSvg .chip-s1,#stageSvg .chip-s2,#stageSvg .chip-s3,#stageSvg .chip-s4,#stageSvg .chip-s5,
+#stageSvg .lbl-cane,#stageSvg .lbl-shoe,#stageSvg .sun-arc,#stageSvg .end-seal,#stageSvg .seal-ring{opacity:0}
+#stageSvg.paused *{animation-play-state:paused!important}
+/* idle life */
+.el-breathe{transform-origin:50% 100%;animation:breathe 4.2s ease-in-out infinite}
+.stud-bob{transform-origin:50% 100%;animation:breathe 3.6s ease-in-out .4s infinite}
+@keyframes breathe{0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.018)}}
+.st-blink{transform-origin:50% 50%;animation:blink 4.6s infinite}
+@keyframes blink{0%,91%,100%{transform:scaleY(1)}94%{transform:scaleY(.08)}97%{transform:scaleY(1)}}
+.steam{animation:steamRise 3.2s ease-in-out infinite}
+@keyframes steamRise{0%{transform:translateY(5px);opacity:0}30%{opacity:.75}100%{transform:translateY(-15px);opacity:0}}
+.smoke-a{animation:steamRise 4.4s ease-in-out infinite}
+.smoke-b{animation:steamRise 4.4s ease-in-out 2.2s infinite}
+.cloud-a{animation:drift 11s ease-in-out infinite alternate}
+.cloud-b{animation:drift 14s ease-in-out infinite alternate-reverse}
+@keyframes drift{from{transform:translateX(-10px)}to{transform:translateX(16px)}}
+.lantern-sway{transform-origin:50% 0%;animation:sway 5.2s ease-in-out infinite}
+.tassel{transform-origin:50% 0%;animation:sway 4s ease-in-out .8s infinite}
+@keyframes sway{0%,100%{transform:rotate(-2.4deg)}50%{transform:rotate(2.4deg)}}
+.cat-tail{transform-origin:0% 100%;animation:wag 2.8s ease-in-out infinite}
+@keyframes wag{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(16deg)}}
+.sun-glow{transform-origin:50% 50%;animation:pulseGlow 4s ease-in-out infinite}
+@keyframes pulseGlow{0%,100%{transform:scale(1);opacity:.8}50%{transform:scale(1.14);opacity:1}}
+/* shared transition props */
+.cane-move{transform:rotate(-14deg);transform-origin:19% 100%;transition:transform calc(1.3s/var(--spd)) cubic-bezier(.45,0,.25,1.15) calc(.5s/var(--spd))}
+.sun-move{transition:transform calc(3s/var(--spd)) ease}
+.sun-core{transition:fill calc(2.6s/var(--spd)) ease,stroke calc(2.6s/var(--spd)) ease}
+.sky-dusk{transition:opacity calc(2.6s/var(--spd)) ease}
+.mtn-far,.mtn-near{transition:fill calc(2.6s/var(--spd)) ease}
+.light-beam,.dusk-tint,.lantern-glow{transition:opacity calc(2.2s/var(--spd)) ease}
+.door-panel{transition:transform calc(1.4s/var(--spd)) ease calc(3s/var(--spd))}
+.stud-kneel,.stud-stand{transition:opacity calc(.5s/var(--spd)) ease calc(.15s/var(--spd))}
+.el-arm-l{transform-origin:100% 0%}
+.el-arm-r{transform-origin:0% 0%}
+.el-head{transform-origin:50% 82%}
+.st-head{transform-origin:50% 95%}
+.el-yawn{transform-origin:50% 0%;transform:scaleY(.1)}
+.stud-kneel,.stud-stand{transform-origin:50% 100%}
+.shoes-wiggle{transform-origin:50% 100%}
+.bub-elder-tea,.bub-stud-thanks,.bub-q,.bub-ex,.bub-stud-bye,.bub-elder-bye{transform-origin:50% 100%}
+.lbl-cane,.lbl-shoe,.cane-glow,.shoe-glow,.end-seal,.seal-ring{transform-origin:50% 50%}
+/* ---------- SCENE 1 ---------- */
+.sc-1 .stud-kneel{animation:bowIn calc(2.6s/var(--spd)) ease calc(.5s/var(--spd)) 1 both}
+@keyframes bowIn{0%,80%,100%{transform:rotate(0)}30%,55%{transform:rotate(15deg)}}
+.sc-1 .el-arm-l{animation:sip calc(3.6s/var(--spd)) ease calc(1.4s/var(--spd)) 1 both}
+@keyframes sip{0%,82%,100%{transform:rotate(0)}28%,58%{transform:rotate(-135deg)}}
+.sc-1 .chip-s1{animation:chipIn calc(6s/var(--spd)) ease calc(.8s/var(--spd)) 1 both}
+.sc-1 .bub-elder-tea{animation:popFade calc(3.2s/var(--spd)) ease calc(1.6s/var(--spd)) 1 both}
+.sc-1 .bub-stud-thanks{animation:popFade calc(3s/var(--spd)) ease calc(4.7s/var(--spd)) 1 both}
+@keyframes chipIn{0%{opacity:0;transform:translateY(-9px)}10%,84%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(-6px)}}
+@keyframes popFade{0%{opacity:0;transform:scale(.5)}14%{opacity:1;transform:scale(1.08)}24%{transform:scale(1)}76%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(.92)}}
+/* ---------- SCENE 2 ---------- */
+.sc-2 .el-eyes-happy,.sc-2 .el-mouth-smile,.sc-3 .el-mouth-smile{opacity:0}
+.sc-2 .el-eyes-squeeze{opacity:1}
+.sc-2 .el-cup{opacity:0}
+.sc-2 .el-head{animation:headYawn calc(5.6s/var(--spd)) ease calc(.6s/var(--spd)) 1 both}
+@keyframes headYawn{0%,86%,100%{transform:rotate(0)}22%,62%{transform:rotate(-7deg)}}
+.sc-2 .el-yawn{animation:yawnMouth calc(5.6s/var(--spd)) ease calc(.6s/var(--spd)) 1 both}
+@keyframes yawnMouth{0%{opacity:0;transform:scaleY(.1)}12%{opacity:1;transform:scaleY(.45)}30%,55%{opacity:1;transform:scaleY(1)}76%{opacity:1;transform:scaleY(.3)}88%,100%{opacity:0;transform:scaleY(.1)}}
+.sc-2 .el-arm-l{animation:stretchL calc(5.6s/var(--spd)) ease calc(.6s/var(--spd)) 1 both}
+.sc-2 .el-arm-r{animation:stretchR calc(5.6s/var(--spd)) ease calc(.6s/var(--spd)) 1 both}
+@keyframes stretchL{0%,84%,100%{transform:rotate(0)}26%,58%{transform:rotate(120deg)}}
+@keyframes stretchR{0%,84%,100%{transform:rotate(0)}26%,58%{transform:rotate(-120deg)}}
+.sc-2 .el-yawn-txt{animation:floatTxt calc(4s/var(--spd)) ease calc(1.5s/var(--spd)) 1 both}
+.sc-2 .cat-z{animation:floatTxt calc(4s/var(--spd)) ease calc(3s/var(--spd)) 1 both}
+@keyframes floatTxt{0%{opacity:0;transform:translateY(8px)}25%,70%{opacity:1}70%{transform:translateY(-14px)}100%{opacity:0;transform:translateY(-26px)}}
+.sc-2 .el-tear{animation:tearDrop calc(3s/var(--spd)) ease calc(2.1s/var(--spd)) 1 both}
+.st-sweat{transform-origin:50% 50%}
+@keyframes tearDrop{0%{opacity:0;transform:translateY(0)}30%,70%{opacity:1}100%{opacity:0;transform:translateY(8px)}}
+.sc-2 .stretch-lines{animation:popFade calc(3s/var(--spd)) ease calc(1.9s/var(--spd)) 1 both}
+.sc-2 .bub-q{animation:popFade calc(3.4s/var(--spd)) ease calc(2.7s/var(--spd)) 1 both}
+.sc-2 .st-mouth-o,.sc-3 .st-mouth-o{opacity:1}
+.sc-2 .st-mouth-smile,.sc-3 .st-mouth-smile{opacity:0}
+.sc-2 .chip-s2{animation:chipIn calc(6s/var(--spd)) ease calc(1s/var(--spd)) 1 both}
+/* ---------- SCENE 3 ---------- */
+.sc-3 .cane-move{transform:translate(-182px,7px) rotate(9deg)}
+.sc-3 .el-arm-r{animation:grip calc(5.4s/var(--spd)) ease calc(.5s/var(--spd)) 1 both}
+@keyframes grip{0%{transform:rotate(0)}28%,72%{transform:rotate(-18deg)}100%{transform:rotate(-10deg)}}
+.sc-3 .el-head{animation:lookDown calc(6s/var(--spd)) ease calc(.9s/var(--spd)) 1 both}
+@keyframes lookDown{0%,88%,100%{transform:rotate(0) translateY(0)}24%,70%{transform:rotate(7deg) translateY(3px)}}
+.sc-3 .shoes-wiggle{animation:wiggle calc(1.5s/var(--spd)) ease calc(2.2s/var(--spd)) 2}
+@keyframes wiggle{0%,100%{transform:rotate(0)}25%{transform:rotate(5deg)}75%{transform:rotate(-5deg)}}
+.sc-3 .shoe-glow,.sc-3 .cane-glow{animation:glowPulse calc(2.4s/var(--spd)) ease calc(2s/var(--spd)) 2 both}
+@keyframes glowPulse{0%,100%{opacity:0;transform:scale(.85)}50%{opacity:.95;transform:scale(1.1)}}
+.sc-3 .lbl-cane{animation:popStay calc(4.6s/var(--spd)) ease calc(2.4s/var(--spd)) 1 both}
+.sc-3 .lbl-shoe{animation:popStay calc(4.2s/var(--spd)) ease calc(3s/var(--spd)) 1 both}
+@keyframes popStay{0%{opacity:0;transform:scale(.4)}12%{opacity:1;transform:scale(1.12)}20%{transform:scale(1)}86%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(.9)}}
+.sc-3 .bub-ex{animation:popFade calc(3.2s/var(--spd)) ease calc(3.4s/var(--spd)) 1 both}
+.sc-3 .st-sweat{animation:tearDrop calc(2.6s/var(--spd)) ease calc(3.6s/var(--spd)) 1 both}
+.sc-3 .chip-s3{animation:chipIn calc(6.4s/var(--spd)) ease calc(1s/var(--spd)) 1 both}
+/* ---------- SCENE 4 ---------- */
+.sc-4 .sky-dusk,.sc-5 .sky-dusk{opacity:1}
+.sc-4 .sun-move{transform:translate(55px,112px)}
+.sc-5 .sun-move{transform:translate(60px,122px)}
+.sc-4 .sun-core,.sc-5 .sun-core{fill:#f28c3a;stroke:#d96a2e}
+.sc-4 .mtn-far,.sc-5 .mtn-far{fill:#8a76a8}
+.sc-4 .mtn-near,.sc-5 .mtn-near{fill:#6f5f8a}
+.sc-4 .light-beam{opacity:.32}.sc-5 .light-beam{opacity:.36}
+.sc-4 .dusk-tint{opacity:.10}.sc-5 .dusk-tint{opacity:.14}
+.sc-4 .lantern-glow{opacity:.62}.sc-5 .lantern-glow{opacity:.72}
+.sc-4 .el-head{animation:lookWindow calc(7s/var(--spd)) ease calc(.6s/var(--spd)) 1 both}
+@keyframes lookWindow{0%{transform:rotate(0)}20%,80%{transform:rotate(10deg)}100%{transform:rotate(6deg)}}
+.sc-4 .st-head{animation:lookWindowS calc(7s/var(--spd)) ease calc(1.4s/var(--spd)) 1 both}
+@keyframes lookWindowS{0%,90%,100%{transform:rotate(0)}22%,78%{transform:rotate(8deg)}}
+.sc-4 .birds{animation:birdsFly calc(7s/var(--spd)) linear calc(1.2s/var(--spd)) 1 both}
+.sc-5 .birds{animation:birdsFly calc(7s/var(--spd)) linear calc(1s/var(--spd)) 1 both}
+@keyframes birdsFly{0%{opacity:0;transform:translateX(34px)}15%,82%{opacity:1}100%{opacity:0;transform:translateX(-72px)}}
+.sc-4 .sun-arc{animation:chipIn calc(6s/var(--spd)) ease calc(1.7s/var(--spd)) 1 both}
+.sc-4 .chip-s4{animation:chipIn calc(6.4s/var(--spd)) ease calc(1.2s/var(--spd)) 1 both}
+/* ---------- SCENE 5 ---------- */
+.sc-5 .stud-kneel{opacity:0}
+.sc-5 .stud-stand{opacity:1;animation:bowDeep calc(3s/var(--spd)) ease calc(.5s/var(--spd)) 1 both}
+@keyframes bowDeep{0%,86%,100%{transform:rotate(0)}30%,56%{transform:rotate(22deg)}}
+.sc-5 .stud-move{animation:walkOut calc(5.2s/var(--spd)) ease-in calc(3.4s/var(--spd)) 1 both}
+@keyframes walkOut{0%{transform:translateX(0);opacity:1}82%{opacity:1}100%{transform:translateX(-268px);opacity:0}}
+.sc-5 .stud-bob{animation:walkBob calc(.5s/var(--spd)) ease-in-out calc(3.4s/var(--spd)) 10}
+@keyframes walkBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+.sc-5 .bub-stud-bye{animation:popFade calc(3.2s/var(--spd)) ease calc(.6s/var(--spd)) 1 both}
+.sc-5 .bub-elder-bye{animation:popFade calc(3.4s/var(--spd)) ease calc(2.4s/var(--spd)) 1 both}
+.sc-5 .el-arm-r{animation:wave calc(2.6s/var(--spd)) ease calc(2.2s/var(--spd)) 2 both}
+@keyframes wave{0%,100%{transform:rotate(-30deg)}25%,75%{transform:rotate(-95deg)}50%{transform:rotate(-58deg)}}
+.sc-5 .door-panel{transform:translateX(-108px)}
+.sc-5 .end-seal{animation:stampIn calc(1.1s/var(--spd)) cubic-bezier(.2,1.4,.4,1) calc(8s/var(--spd)) 1 both}
+@keyframes stampIn{0%{opacity:0;transform:scale(2.4) rotate(-14deg)}60%{opacity:1;transform:scale(.92) rotate(-7deg)}100%{opacity:1;transform:scale(1) rotate(-8deg)}}
+.sc-5 .seal-ring{animation:ringOut calc(1.2s/var(--spd)) ease calc(8.15s/var(--spd)) 1 both}
+@keyframes ringOut{0%{opacity:.85;transform:scale(.4)}100%{opacity:0;transform:scale(1.65)}}
+.sc-5 .chip-s5{animation:chipIn calc(6.6s/var(--spd)) ease calc(1s/var(--spd)) 1 both}
+.sc-5 .cat-z{animation:floatTxt calc(5s/var(--spd)) ease calc(4s/var(--spd)) 1 both}
+</style>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<path id="wavePath" d="M0 24 Q30 4 60 24 T120 24 T180 24 T240 24 T300 24 T360 24 T420 24 T480 24 T540 24 T600 24 T660 24 T720 24 T780 24 T840 24 T900 24 T960 24 T1020 24 T1080 24 T1140 24 T1200 24 V40 H0 Z"/>
+</defs></svg>
+<div id="bgDrift" aria-hidden="true"></div>
+<canvas id="petals" aria-hidden="true"></canvas>
+
+<header id="topNav">
+  <div class="nav-in">
+    <a class="brand" href="#hero">
+      <span class="brand-seal">禮</span>
+      <span><b>侍坐之禮 · 古禮小劇場</b><small>禮記 ・ 曲禮上</small></span>
+    </a>
+    <nav class="nav-links" aria-label="頁面導覽">
+      <a href="#story" data-sec="story">動畫故事</a>
+      <a href="#classic" data-sec="classic">原文注釋</a>
+      <a href="#meaning" data-sec="meaning">白話解說</a>
+      <a href="#quiz" data-sec="quiz">禮記學堂</a>
+    </nav>
+    <button id="navMusic" class="music-btn" aria-pressed="true" title="配樂開關">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+      <span id="navMusicTxt">配樂・開</span>
+    </button>
+  </div>
+</header>
+
+<main>
+<!-- ================= HERO ================= -->
+<section id="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="hero-chip"><i></i>辰時 ・ 開卷 ｜ 出自《禮記・曲禮上》</span>
+      <h1 class="hero-title">侍坐之<em>禮</em></h1>
+      <p class="hero-sub">一句古禮，讀懂體貼的分寸。</p>
+      <blockquote class="hero-quote">「侍坐於君子，君子欠伸，撰杖屨，視日蚤莫，侍坐者請出矣。」</blockquote>
+      <div class="hero-ctas">
+        <button class="btn btn-p" id="heroPlay"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg>開始觀賞動畫</button>
+        <a class="btn btn-g" href="#meaning"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 19.5V6a2 2 0 0 1 2-2h14v14H6a2 2 0 0 0-2 2z"/><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/></svg>讀白話解說</a>
+      </div>
+      <div class="hero-stats">
+        <span class="stat-chip"><b>五幕</b>手繪動畫</span>
+        <span class="stat-chip"><b>古風</b>生成配樂</span>
+        <span class="stat-chip"><b>逐句</b>注音注釋</span>
+        <span class="stat-chip"><b>四題</b>禮記小測驗</span>
+      </div>
+    </div>
+    <div class="hero-art" id="heroArt" aria-hidden="true">
+      <svg viewBox="0 0 520 520">
+        <defs>
+          <linearGradient id="hSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a6fae"/><stop offset=".5" stop-color="#e8875a"/><stop offset="1" stop-color="#f4c26b"/></linearGradient>
+          <radialGradient id="hGlow"><stop offset="0" stop-color="#ffd97a"/><stop offset="1" stop-color="#ffd97a" stop-opacity="0"/></radialGradient>
+          <clipPath id="hWin"><circle cx="260" cy="238" r="182"/></clipPath>
+        </defs>
+        <circle cx="260" cy="238" r="206" fill="none" stroke="#d9a441" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round"/>
+        <circle cx="260" cy="238" r="196" fill="#8a5a3b"/>
+        <circle cx="260" cy="238" r="184" fill="#a9713f"/>
+        <g clip-path="url(#hWin)">
+          <rect x="78" y="56" width="364" height="364" fill="url(#hSky)"/>
+          <circle cx="330" cy="150" r="44" fill="url(#hGlow)"/>
+          <circle cx="330" cy="150" r="27" fill="#f7c948" stroke="#e8a437" stroke-width="3"/>
+          <g class="cloud-a"><ellipse cx="150" cy="120" rx="34" ry="12" fill="#fdf3dc" opacity=".85"/><ellipse cx="176" cy="112" rx="22" ry="10" fill="#fdf3dc" opacity=".85"/></g>
+          <g class="cloud-b"><ellipse cx="390" cy="210" rx="30" ry="10" fill="#fdf3dc" opacity=".7"/></g>
+          <path d="M78 300 Q150 250 210 292 Q260 258 320 296 Q380 262 442 300 L442 420 L78 420 Z" fill="#8a76a8"/>
+          <path d="M78 330 Q160 292 240 326 Q330 296 442 332 L442 420 L78 420 Z" fill="#6f5f8a"/>
+          <rect x="78" y="352" width="364" height="68" fill="#d9b47c"/>
+          <ellipse cx="260" cy="404" rx="152" ry="24" fill="#ecd9a8" stroke="#caa25f" stroke-width="3"/>
+          <rect x="200" y="330" width="120" height="15" rx="6" fill="#9c6a42" stroke="#5e3d24" stroke-width="2.5"/>
+          <rect x="210" y="345" width="10" height="34" fill="#7d5232"/><rect x="300" y="345" width="10" height="34" fill="#7d5232"/>
+          <path d="M243 328 Q240 312 258 311 Q276 312 273 328 Q258 334 243 328 Z" fill="#9fc4ad" stroke="#6f9a82" stroke-width="2.5"/>
+          <path d="M272 318 Q282 315 283 308" fill="none" stroke="#6f9a82" stroke-width="5" stroke-linecap="round"/>
+          <path class="steam" d="M258 304 q-5 -7 0 -13 q5 -6 0 -11" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+          <ellipse cx="352" cy="398" rx="42" ry="11" fill="#4a5f8a" stroke="#37476a" stroke-width="2.5"/>
+          <path d="M322 396 C320 372 330 352 338 346 L366 346 C374 352 384 372 382 396 Q352 404 322 396 Z" fill="#5d76a3" stroke="#37476a" stroke-width="3"/>
+          <path d="M328 390 Q352 398 376 390" fill="none" stroke="#d9a441" stroke-width="4"/>
+          <circle cx="352" cy="322" r="28" fill="#f8ddb8" stroke="#dfb98d" stroke-width="2.5"/>
+          <path d="M326 314 Q324 296 352 294 Q380 296 378 314 Q366 304 352 304 Q338 304 326 314 Z" fill="#f1ede4" stroke="#d8d2c4" stroke-width="2"/>
+          <circle cx="352" cy="290" r="9" fill="#f1ede4" stroke="#d8d2c4" stroke-width="2"/>
+          <path d="M338 320 q4 4 8 0 M358 320 q4 4 8 0" fill="none" stroke="#3b2f28" stroke-width="2.6" stroke-linecap="round"/>
+          <circle cx="334" cy="328" r="4" fill="#f0a08a" opacity=".6"/><circle cx="370" cy="328" r="4" fill="#f0a08a" opacity=".6"/>
+          <path d="M338 332 Q336 352 352 356 Q368 352 366 332 Q359 338 352 337 Q345 338 338 332 Z" fill="#f6f3ec" stroke="#ddd6c8" stroke-width="2"/>
+          <ellipse cx="172" cy="400" rx="36" ry="10" fill="#7fa88b" stroke="#5d8a6e" stroke-width="2.5"/>
+          <path d="M146 398 C144 378 152 362 160 357 L184 357 C192 362 200 378 198 398 Q172 405 146 398 Z" fill="#f2b48c" stroke="#b05e3a" stroke-width="3"/>
+          <path d="M151 392 Q172 399 193 392" fill="none" stroke="#c8442c" stroke-width="3.5"/>
+          <circle cx="172" cy="336" r="23" fill="#fbe3c2" stroke="#e0b98c" stroke-width="2.5"/>
+          <path d="M150 331 Q148 313 172 312 Q196 313 194 331 Q183 322 172 322 Q161 322 150 331 Z" fill="#3a3230"/>
+          <circle cx="153" cy="313" r="7" fill="#3a3230"/><circle cx="191" cy="313" r="7" fill="#3a3230"/>
+          <circle cx="153" cy="318" r="2.4" fill="#c8442c"/><circle cx="191" cy="318" r="2.4" fill="#c8442c"/>
+          <circle cx="164" cy="336" r="3" fill="#3b2f28"/><circle cx="180" cy="336" r="3" fill="#3b2f28"/>
+          <circle cx="165" cy="335" r="1" fill="#fff"/><circle cx="181" cy="335" r="1" fill="#fff"/>
+          <circle cx="158" cy="342" r="3.4" fill="#f2a08a" opacity=".65"/><circle cx="186" cy="342" r="3.4" fill="#f2a08a" opacity=".65"/>
+          <path d="M168 344 q4 4 8 0" fill="none" stroke="#a4552f" stroke-width="2.2" stroke-linecap="round"/>
+          <ellipse cx="252" cy="404" rx="17" ry="10" fill="#e8a35c" stroke="#c07a3a" stroke-width="2.4"/>
+          <circle cx="238" cy="397" r="8" fill="#e8a35c" stroke="#c07a3a" stroke-width="2.4"/>
+          <path d="M233 391 l-2 -5 l5 2 M243 391 l2 -5 l-5 2" fill="#e8a35c" stroke="#c07a3a" stroke-width="2"/>
+          <path d="M234 397 q2 2 4 0 M240 397 q2 2 4 0" fill="none" stroke="#7a4034" stroke-width="1.6" stroke-linecap="round"/>
+          <path d="M404 396 L414 316 Q415 304 426 305" fill="none" stroke="#8a5a3b" stroke-width="7" stroke-linecap="round"/>
+          <g stroke="#8a5a3b" stroke-width="6" opacity=".92"><line x1="168" y1="60" x2="168" y2="416"/><line x1="260" y1="56" x2="260" y2="420"/><line x1="352" y1="60" x2="352" y2="416"/><line x1="82" y1="176" x2="438" y2="176"/><line x1="82" y1="300" x2="438" y2="300"/></g>
+        </g>
+        <circle cx="260" cy="238" r="182" fill="none" stroke="#6d452c" stroke-width="4"/>
+        <circle cx="260" cy="36" r="5" fill="#d9a441"/><circle cx="260" cy="440" r="5" fill="#d9a441"/><circle cx="58" cy="238" r="5" fill="#d9a441"/><circle cx="462" cy="238" r="5" fill="#d9a441"/>
+        <g class="float-a"><circle cx="62" cy="92" r="27" fill="#fbf5e6" stroke="#d9a441" stroke-width="2.5"/><text x="62" y="101" text-anchor="middle" font-family="LXGW WenKai TC,serif" font-size="26" fill="#c8442c">茶</text></g>
+        <g class="float-b"><circle cx="456" cy="74" r="27" fill="#fbf5e6" stroke="#d9a441" stroke-width="2.5"/><text x="456" y="83" text-anchor="middle" font-family="LXGW WenKai TC,serif" font-size="26" fill="#c8442c">呵</text></g>
+        <g class="float-b"><circle cx="46" cy="398" r="27" fill="#fbf5e6" stroke="#d9a441" stroke-width="2.5"/><text x="46" y="407" text-anchor="middle" font-family="LXGW WenKai TC,serif" font-size="26" fill="#c8442c">杖</text></g>
+        <g class="float-a"><circle cx="472" cy="424" r="27" fill="#fbf5e6" stroke="#d9a441" stroke-width="2.5"/><text x="472" y="433" text-anchor="middle" font-family="LXGW WenKai TC,serif" font-size="26" fill="#c8442c">暮</text></g>
+        <g class="tassel"><line x1="260" y1="446" x2="260" y2="474" stroke="#c8442c" stroke-width="3"/><circle cx="260" cy="479" r="6" fill="#c8442c"/><path d="M255 485 L252 505 M260 486 L260 508 M265 485 L268 505" stroke="#c8442c" stroke-width="2.6" stroke-linecap="round"/></g>
+      </svg>
+    </div>
+  </div>
+  <div class="scroll-hint">往下讀禮<span></span></div>
+</section>
+
+<svg class="divider" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><use href="#wavePath" fill="currentColor" opacity=".4" transform="translate(0,-7)"/><use href="#wavePath" fill="currentColor"/></svg>
+
+<!-- ================= STORY ================= -->
+<section id="story" class="sec">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-num">壹</span>
+      <h2>動畫故事 ・ 五幕小劇場</h2>
+      <span class="time-chip">巳時 ・ 觀戲</span>
+      <p class="sec-sub">長者的一呵欠、一拿杖、一瞥日頭，都是無聲的訊號——看小書生如何讀懂，優雅告退。</p>
+    </div>
+    <div class="story-grid">
+      <div class="stage-col reveal">
+        <div class="stage-wrap" id="stageWrap">
+          <svg id="stageSvg" class="sc-1" viewBox="0 0 1200 675" role="img" aria-label="古風客廳動畫：老長者與小書生對坐，長者打呵欠、拿拐杖、看日頭，小書生起身告退">
+            <defs>
+              <linearGradient id="wallG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7ead0"/><stop offset="1" stop-color="#eedcb6"/></linearGradient>
+              <linearGradient id="floorG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9b47c"/><stop offset="1" stop-color="#c79b63"/></linearGradient>
+              <linearGradient id="woodG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a06c44"/><stop offset="1" stop-color="#7d5232"/></linearGradient>
+              <linearGradient id="skyDayG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe9e2"/><stop offset="1" stop-color="#f6ecc9"/></linearGradient>
+              <linearGradient id="skyDuskG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a6fae"/><stop offset=".55" stop-color="#e8875a"/><stop offset="1" stop-color="#f4c26b"/></linearGradient>
+              <linearGradient id="robeElderG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5d76a3"/><stop offset="1" stop-color="#46597e"/></linearGradient>
+              <linearGradient id="robeStudG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f2b48c"/><stop offset="1" stop-color="#e08a5e"/></linearGradient>
+              <linearGradient id="beamG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7c96b" stop-opacity=".85"/><stop offset="1" stop-color="#f7c96b" stop-opacity="0"/></linearGradient>
+              <radialGradient id="sunGlow"><stop offset="0" stop-color="#ffd97a"/><stop offset="1" stop-color="#ffd97a" stop-opacity="0"/></radialGradient>
+              <radialGradient id="lanternGlow"><stop offset="0" stop-color="#ff9a5c"/><stop offset="1" stop-color="#ff9a5c" stop-opacity="0"/></radialGradient>
+              <radialGradient id="vinG" cx=".5" cy=".45" r=".75"><stop offset=".68" stop-color="#3b2f28" stop-opacity="0"/><stop offset="1" stop-color="#3b2f28" stop-opacity=".16"/></radialGradient>
+              <clipPath id="winClip"><circle cx="920" cy="255" r="136"/></clipPath>
+              <clipPath id="doorClip"><rect x="60" y="162" width="106" height="371"/></clipPath>
+            </defs>
+
+            <rect x="0" y="0" width="1200" height="524" fill="url(#wallG)"/>
+            <rect x="0" y="0" width="1200" height="26" fill="#8a5a3b"/>
+            <rect x="0" y="26" width="1200" height="6" fill="#a9713f" opacity=".7"/>
+            <rect x="26" y="26" width="18" height="498" fill="#a9713f" opacity=".55"/>
+            <rect x="1156" y="26" width="18" height="498" fill="#a9713f" opacity=".55"/>
+
+            <rect x="44" y="146" width="138" height="400" rx="6" fill="#8a5a3b" stroke="#6d452c" stroke-width="3"/>
+            <g clip-path="url(#doorClip)">
+              <rect x="60" y="162" width="106" height="371" fill="url(#skyDuskG)"/>
+              <path d="M60 420 Q100 390 130 414 Q150 398 166 412 L166 533 L60 533 Z" fill="#6f5f8a"/>
+              <rect x="60" y="470" width="106" height="63" fill="#8a6f5a"/>
+              <ellipse cx="113" cy="505" rx="26" ry="8" fill="#c9b294"/>
+              <circle cx="113" cy="225" r="20" fill="url(#lanternGlow)"/>
+              <circle cx="113" cy="225" r="7" fill="#f4c26b"/>
+              <g class="door-panel">
+                <rect x="60" y="162" width="106" height="371" fill="#b07a45" stroke="#8a5a3b" stroke-width="2"/>
+                <g stroke="#8a5a3b" stroke-width="4" opacity=".7"><line x1="86" y1="162" x2="86" y2="533"/><line x1="113" y1="162" x2="113" y2="533"/><line x1="140" y1="162" x2="140" y2="533"/><line x1="60" y1="240" x2="166" y2="240"/><line x1="60" y1="320" x2="166" y2="320"/><line x1="60" y1="400" x2="166" y2="400"/><line x1="60" y1="470" x2="166" y2="470"/></g>
+                <circle cx="150" cy="350" r="6" fill="#d9a441" stroke="#b8862f" stroke-width="2"/>
+              </g>
+            </g>
+            <rect x="60" y="162" width="106" height="371" fill="none" stroke="#6d452c" stroke-width="4"/>
+
+            <circle cx="920" cy="255" r="162" fill="#8a5a3b"/>
+            <circle cx="920" cy="255" r="150" fill="#a9713f"/>
+            <circle cx="920" cy="255" r="136" fill="#f6ecc9"/>
+            <g clip-path="url(#winClip)">
+              <rect x="784" y="119" width="272" height="272" fill="url(#skyDayG)"/>
+              <rect class="sky-dusk" x="784" y="119" width="272" height="272" fill="url(#skyDuskG)"/>
+              <g transform="translate(900,190)"><g class="sun-move">
+                <circle class="sun-glow" r="40" fill="url(#sunGlow)"/>
+                <circle class="sun-core" r="24" fill="#f7c948" stroke="#e8a437" stroke-width="3"/>
+              </g></g>
+              <g transform="translate(842,168)"><g class="cloud-a"><ellipse rx="30" ry="11" fill="#fdf3dc" opacity=".9"/><ellipse cx="22" cy="-7" rx="19" ry="9" fill="#fdf3dc" opacity=".9"/></g></g>
+              <g transform="translate(986,228)"><g class="cloud-b"><ellipse rx="26" ry="9" fill="#fdf3dc" opacity=".75"/></g></g>
+              <path class="mtn-far" d="M784 330 Q850 280 905 322 Q950 292 1000 326 L1056 330 L1056 391 L784 391 Z" fill="#9db8a0"/>
+              <path class="mtn-near" d="M784 352 Q860 316 930 348 Q990 322 1056 350 L1056 391 L784 391 Z" fill="#7fa88b"/>
+              <g transform="translate(866,196)"><g class="birds">
+                <path d="M0 0 q5 -6 10 0 q5 -6 10 0" fill="none" stroke="#3b2f28" stroke-width="2.4" stroke-linecap="round"/>
+                <path d="M30 -14 q4 -5 8 0 q4 -5 8 0" fill="none" stroke="#3b2f28" stroke-width="2.2" stroke-linecap="round"/>
+              </g></g>
+              <g stroke="#8a5a3b" stroke-width="7" opacity=".95">
+                <line x1="872" y1="119" x2="872" y2="391"/><line x1="920" y1="119" x2="920" y2="391"/><line x1="968" y1="119" x2="968" y2="391"/>
+                <line x1="784" y1="207" x2="1056" y2="207"/><line x1="784" y1="303" x2="1056" y2="303"/>
+              </g>
+            </g>
+            <circle cx="920" cy="255" r="136" fill="none" stroke="#6d452c" stroke-width="4"/>
+            <circle cx="920" cy="99" r="5" fill="#d9a441"/><circle cx="920" cy="411" r="5" fill="#d9a441"/><circle cx="764" cy="255" r="5" fill="#d9a441"/><circle cx="1076" cy="255" r="5" fill="#d9a441"/>
+
+            <rect x="112" y="92" width="116" height="10" rx="5" fill="#8a5a3b"/>
+            <circle cx="112" cy="97" r="6" fill="#d9a441"/><circle cx="228" cy="97" r="6" fill="#d9a441"/>
+            <rect x="120" y="102" width="100" height="226" fill="#fbf3dd" stroke="#d9c08a" stroke-width="2.5"/>
+            <rect x="128" y="110" width="84" height="210" fill="none" stroke="#e4cf9e" stroke-width="1.5"/>
+            <text x="168" y="242" text-anchor="middle" font-family="LXGW WenKai TC,serif" font-size="84" fill="#3b2f28">禮</text>
+            <text x="206" y="136" text-anchor="middle" font-family="LXGW WenKai TC,serif" font-size="15" fill="#8a6a4a">曲</text>
+            <text x="206" y="155" text-anchor="middle" font-family="LXGW WenKai TC,serif" font-size="15" fill="#8a6a4a">禮</text>
+            <circle cx="140" cy="300" r="9" fill="#c8442c" opacity=".85"/>
+            <rect x="110" y="328" width="120" height="12" rx="6" fill="#8a5a3b"/>
+            <g transform="translate(170,340)"><g class="tassel">
+              <line x1="0" y1="0" x2="0" y2="28" stroke="#c8442c" stroke-width="3"/>
+              <circle cx="0" cy="32" r="6" fill="#c8442c"/>
+              <path d="M-4 38 L-6 56 M0 39 L0 58 M4 38 L6 56" stroke="#c8442c" stroke-width="2.5" stroke-linecap="round"/>
+            </g></g>
+
+            <g transform="translate(520,26)"><g class="lantern-sway">
+              <line x1="0" y1="0" x2="0" y2="58" stroke="#6d452c" stroke-width="3"/>
+              <ellipse class="lantern-glow" cx="0" cy="92" rx="48" ry="54" fill="url(#lanternGlow)" opacity=".28"/>
+              <ellipse cx="0" cy="92" rx="32" ry="38" fill="#e85d3d" stroke="#b23a24" stroke-width="3"/>
+              <path d="M-16 62 Q-22 92 -16 122 M0 56 L0 128 M16 62 Q22 92 16 122" fill="none" stroke="#b23a24" stroke-width="2" opacity=".6"/>
+              <rect x="-14" y="50" width="28" height="8" rx="3" fill="#d9a441"/>
+              <rect x="-12" y="126" width="24" height="7" rx="3" fill="#d9a441"/>
+              <text x="0" y="100" text-anchor="middle" font-family="LXGW WenKai TC,serif" font-size="24" fill="#fbf0da">安</text>
+              <line x1="0" y1="133" x2="0" y2="148" stroke="#c8442c" stroke-width="2.5"/>
+              <circle cx="0" cy="151" r="4" fill="#c8442c"/>
+              <path d="M-3 155 L-4 166 M0 156 L0 168 M3 155 L4 166" stroke="#c8442c" stroke-width="2" stroke-linecap="round"/>
+            </g></g>
+
+            <rect x="0" y="520" width="1200" height="155" fill="url(#floorG)"/>
+            <rect x="0" y="516" width="1200" height="10" fill="#8a5a3b"/>
+            <g stroke="#b08a54" stroke-width="2" opacity=".55">
+              <line x1="150" y1="526" x2="120" y2="675"/><line x1="390" y1="526" x2="370" y2="675"/><line x1="640" y1="526" x2="640" y2="675"/><line x1="890" y1="526" x2="910" y2="675"/><line x1="1120" y1="526" x2="1150" y2="675"/>
+            </g>
+            <rect x="260" y="545" width="620" height="105" rx="18" fill="#ecd9a8" stroke="#caa25f" stroke-width="4"/>
+            <rect x="272" y="556" width="596" height="83" rx="12" fill="none" stroke="#d9b877" stroke-width="2" stroke-dasharray="8 7"/>
+
+            <polygon class="light-beam" points="820,392 1020,392 1100,600 740,600" fill="url(#beamG)"/>
+
+            <g transform="translate(225,592)">
+              <rect x="-26" y="-6" width="52" height="10" rx="4" fill="#8a5a3b"/>
+              <rect x="-20" y="4" width="8" height="10" fill="#7d5232"/><rect x="12" y="4" width="8" height="10" fill="#7d5232"/>
+              <path d="M-18 -10 Q-20 -26 0 -28 Q20 -26 18 -10 Q0 -4 -18 -10 Z" fill="#a9814f" stroke="#8a6a3f" stroke-width="2.5"/>
+              <ellipse cx="0" cy="-27" rx="16" ry="5" fill="#8a6a3f"/>
+              <path class="smoke-a" d="M0 -32 q-8 -12 0 -24 q8 -12 0 -22" fill="none" stroke="#cfc4b0" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+              <path class="smoke-b" d="M4 -32 q8 -12 0 -24 q-8 -12 0 -20" fill="none" stroke="#cfc4b0" stroke-width="2.5" stroke-linecap="round" opacity=".5"/>
+            </g>
+
+            <ellipse cx="605" cy="556" rx="150" ry="14" fill="#7a5a3a" opacity=".18"/>
+            <rect x="488" y="492" width="16" height="58" rx="4" fill="#7d5232" stroke="#5e3d24" stroke-width="2"/>
+            <rect x="706" y="492" width="16" height="58" rx="4" fill="#7d5232" stroke="#5e3d24" stroke-width="2"/>
+            <rect x="482" y="492" width="246" height="12" rx="4" fill="#8a5a3b"/>
+            <rect x="466" y="466" width="278" height="26" rx="9" fill="url(#woodG)" stroke="#5e3d24" stroke-width="3"/>
+            <line x1="474" y1="473" x2="736" y2="473" stroke="#c08a58" stroke-width="3" opacity=".6"/>
+            <g transform="translate(540,452)">
+              <path d="M-26 8 Q-30 -16 0 -18 Q30 -16 26 8 Q0 16 -26 8 Z" fill="#9fc4ad" stroke="#6f9a82" stroke-width="3"/>
+              <path d="M24 -4 Q38 -8 40 -18" fill="none" stroke="#6f9a82" stroke-width="9" stroke-linecap="round"/>
+              <path d="M24 -4 Q38 -8 40 -18" fill="none" stroke="#9fc4ad" stroke-width="5" stroke-linecap="round"/>
+              <path d="M-26 -6 Q-40 0 -28 10" fill="none" stroke="#6f9a82" stroke-width="6" stroke-linecap="round"/>
+              <ellipse cx="0" cy="-17" rx="14" ry="5" fill="#8ab59b" stroke="#6f9a82" stroke-width="2"/>
+              <circle cx="0" cy="-22" r="4" fill="#6f9a82"/>
+              <path class="steam" d="M42 -24 q-5 -8 0 -15 q5 -7 0 -13" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>
+            </g>
+            <g transform="translate(612,462)">
+              <rect x="-10" y="-9" width="20" height="13" rx="5" fill="#fbf0da" stroke="#d9b184" stroke-width="2.5"/>
+              <ellipse cx="0" cy="-8" rx="8" ry="3" fill="#c98d4b"/>
+              <path class="steam" style="animation-delay:1.1s" d="M0 -14 q-4 -7 0 -13 q4 -6 0 -11" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+            </g>
+            <g transform="translate(658,462)">
+              <rect x="-10" y="-9" width="20" height="13" rx="5" fill="#fbf0da" stroke="#d9b184" stroke-width="2.5"/>
+              <ellipse cx="0" cy="-8" rx="8" ry="3" fill="#c98d4b"/>
+              <path class="steam" style="animation-delay:2.2s" d="M0 -14 q4 -7 0 -13 q-4 -6 0 -11" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+            </g>
+            <g transform="translate(700,458)">
+              <ellipse cx="0" cy="0" rx="27" ry="8" fill="#e7d6b2" stroke="#c9ab7c" stroke-width="2"/>
+              <circle cx="-10" cy="-10" r="9" fill="#f2a3a0" stroke="#d97f7c" stroke-width="2"/>
+              <circle cx="4" cy="-13" r="9" fill="#f2a3a0" stroke="#d97f7c" stroke-width="2"/>
+              <circle cx="15" cy="-8" r="8" fill="#f2a3a0" stroke="#d97f7c" stroke-width="2"/>
+              <path d="M4 -20 q2 4 0 7 M-10 -17 q2 4 0 6" stroke="#d97f7c" stroke-width="1.6" fill="none"/>
+              <ellipse cx="10" cy="-24" rx="6" ry="3" fill="#7fa88b" transform="rotate(-20 10 -24)"/>
+            </g>
+            <g transform="translate(497,462)">
+              <rect x="-14" y="-6" width="28" height="10" rx="5" fill="#fbf3dd" stroke="#d9c08a" stroke-width="2"/>
+              <circle cx="14" cy="-1" r="5" fill="#e4cf9e" stroke="#d9c08a" stroke-width="1.5"/>
+            </g>
+
+            <g transform="translate(985,612)"><g class="shoes-wiggle">
+              <g transform="translate(-16,0)">
+                <path d="M-16 0 L14 0 Q20 0 20 -6 Q20 -12 12 -12 L-8 -12 Q-16 -12 -16 -4 Z" fill="#4a5f8a" stroke="#37476a" stroke-width="2.5"/>
+                <circle cx="18" cy="-13" r="5" fill="#d9a441" stroke="#b8862f" stroke-width="1.5"/>
+                <line x1="-14" y1="-1" x2="18" y2="-1" stroke="#f3e7cd" stroke-width="2"/>
+              </g>
+              <g transform="translate(16,-8) scale(.94)">
+                <path d="M-16 0 L14 0 Q20 0 20 -6 Q20 -12 12 -12 L-8 -12 Q-16 -12 -16 -4 Z" fill="#5d76a3" stroke="#37476a" stroke-width="2.5"/>
+                <circle cx="18" cy="-13" r="5" fill="#d9a441" stroke="#b8862f" stroke-width="1.5"/>
+                <line x1="-14" y1="-1" x2="18" y2="-1" stroke="#f3e7cd" stroke-width="2"/>
+              </g>
+            </g></g>
+            <ellipse class="shoe-glow" cx="985" cy="606" rx="46" ry="19" fill="none" stroke="#e8b54a" stroke-width="3" stroke-dasharray="5 6"/>
+
+            <g transform="translate(820,600)">
+              <ellipse cx="0" cy="6" rx="80" ry="20" fill="#4a5f8a" stroke="#37476a" stroke-width="3"/>
+              <ellipse cx="0" cy="6" rx="62" ry="13" fill="none" stroke="#d9a441" stroke-width="2" stroke-dasharray="6 5" opacity=".85"/>
+              <g class="el-breathe">
+                <path d="M-64 2 C-66 -40 -52 -88 -38 -98 L38 -98 C52 -88 66 -40 64 2 Q0 14 -64 2 Z" fill="url(#robeElderG)" stroke="#37476a" stroke-width="3.5"/>
+                <path d="M-59 -7 Q0 5 59 -7" fill="none" stroke="#d9a441" stroke-width="6" opacity=".9"/>
+                <path d="M-16 -96 L0 -74 L16 -96" fill="none" stroke="#f3e7cd" stroke-width="7" stroke-linecap="round"/>
+                <rect x="-44" y="-56" width="88" height="11" rx="5" fill="#d9a441" stroke="#b8862f" stroke-width="2"/>
+                <circle cx="0" cy="-50" r="6" fill="#b8862f"/>
+                <g transform="translate(-36,-84)"><g class="el-arm-l">
+                  <path d="M0 0 Q-26 14 -30 40" fill="none" stroke="#46597e" stroke-width="18" stroke-linecap="round"/>
+                  <circle cx="-30" cy="40" r="10.5" fill="#f6d7b0" stroke="#d9b184" stroke-width="2"/>
+                  <g class="el-cup" transform="translate(-30,30)">
+                    <rect x="-9" y="-6" width="18" height="12" rx="4" fill="#9fc4ad" stroke="#6f9a82" stroke-width="2"/>
+                    <path class="steam" style="animation-delay:.6s" d="M0 -10 q-4 -6 0 -11" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+                  </g>
+                </g></g>
+                <g transform="translate(36,-84)"><g class="el-arm-r">
+                  <path d="M0 0 Q26 14 30 40" fill="none" stroke="#46597e" stroke-width="18" stroke-linecap="round"/>
+                  <circle cx="30" cy="40" r="10.5" fill="#f6d7b0" stroke="#d9b184" stroke-width="2"/>
+                </g></g>
+                <g transform="translate(0,-138)"><g class="el-head">
+                  <circle cx="-51" cy="4" r="8" fill="#f8ddb8" stroke="#dfb98d" stroke-width="2"/>
+                  <circle cx="51" cy="4" r="8" fill="#f8ddb8" stroke="#dfb98d" stroke-width="2"/>
+                  <circle r="52" fill="#f8ddb8" stroke="#dfb98d" stroke-width="3"/>
+                  <path d="M-50 -18 Q-54 -52 0 -56 Q54 -52 50 -18 Q30 -34 0 -34 Q-30 -34 -50 -18 Z" fill="#f1ede4" stroke="#d8d2c4" stroke-width="2.5"/>
+                  <circle cx="0" cy="-62" r="15" fill="#f1ede4" stroke="#d8d2c4" stroke-width="2.5"/>
+                  <rect x="-20" y="-67" width="40" height="6" rx="3" fill="#d9a441" stroke="#b8862f" stroke-width="1.5" transform="rotate(-8)"/>
+                  <path d="M-30 -16 q10 -7 20 -2 M10 -18 q10 -5 20 2" fill="none" stroke="#e8e2d4" stroke-width="7" stroke-linecap="round"/>
+                  <g class="el-eyes-happy"><path d="M-27 -4 q8 8 16 0 M11 -4 q8 8 16 0" fill="none" stroke="#3b2f28" stroke-width="4" stroke-linecap="round"/></g>
+                  <g class="el-eyes-squeeze"><path d="M-27 -9 l14 5 l-14 5 M27 -9 l-14 5 l14 5" fill="none" stroke="#3b2f28" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+                  <circle cx="-36" cy="10" r="7" fill="#f0a08a" opacity=".55"/><circle cx="36" cy="10" r="7" fill="#f0a08a" opacity=".55"/>
+                  <path d="M-2 8 q3 3 6 0" fill="none" stroke="#d9a97e" stroke-width="3" stroke-linecap="round"/>
+                  <path d="M-26 26 Q-30 66 0 76 Q30 66 26 26 Q14 36 0 34 Q-14 36 -26 26 Z" fill="#f6f3ec" stroke="#ddd6c8" stroke-width="2.5"/>
+                  <path d="M-6 18 q-14 2 -20 10 M6 18 q14 2 20 10" fill="none" stroke="#f1ede4" stroke-width="6" stroke-linecap="round"/>
+                  <path class="el-mouth-smile" d="M-8 22 q8 7 16 0" fill="none" stroke="#7a4034" stroke-width="3.5" stroke-linecap="round"/>
+                  <g transform="translate(0,26)"><g class="el-yawn">
+                    <ellipse rx="13" ry="17" fill="#7a4034" stroke="#5e3026" stroke-width="2"/>
+                    <ellipse cx="0" cy="8" rx="7" ry="5" fill="#e08a80"/>
+                  </g></g>
+                  <path class="el-tear" d="M32 -2 q5 7 0 10 q-5 -3 0 -10" fill="#9cd0e8" stroke="#6fa8c8" stroke-width="1.5"/>
+                </g></g>
+              </g>
+              <g class="el-yawn-txt"><text x="70" y="-206" font-family="LXGW WenKai TC,serif" font-size="34" fill="#8a6a4a">呵～</text></g>
+              <g class="stretch-lines">
+                <path d="M-84 -176 q-8 10 -6 22 M-96 -160 q-6 8 -5 17" fill="none" stroke="#d9a441" stroke-width="3.5" stroke-linecap="round"/>
+                <path d="M84 -176 q8 10 6 22 M96 -160 q6 8 5 17" fill="none" stroke="#d9a441" stroke-width="3.5" stroke-linecap="round"/>
+              </g>
+            </g>
+
+            <g transform="translate(400,600)">
+              <ellipse cx="0" cy="5" rx="66" ry="17" fill="#7fa88b" stroke="#5d8a6e" stroke-width="3"/>
+              <ellipse cx="0" cy="5" rx="50" ry="11" fill="none" stroke="#f3e7cd" stroke-width="2" stroke-dasharray="5 5" opacity=".8"/>
+              <g class="stud-move"><g class="stud-bob">
+                <g class="stud-kneel">
+                  <path d="M-54 2 C-56 -34 -44 -74 -30 -82 L30 -82 C44 -74 56 -34 54 2 Q0 12 -54 2 Z" fill="url(#robeStudG)" stroke="#b05e3a" stroke-width="3.5"/>
+                  <path d="M-50 -5 Q0 7 50 -5" fill="none" stroke="#c8442c" stroke-width="5" opacity=".9"/>
+                  <path d="M-13 -80 L0 -62 L13 -80" fill="none" stroke="#fbf0da" stroke-width="6" stroke-linecap="round"/>
+                  <rect x="-34" y="-46" width="68" height="9" rx="4" fill="#c8442c" opacity=".9"/>
+                  <path d="M-30 -66 Q-46 -48 -28 -20" fill="none" stroke="#e08a5e" stroke-width="14" stroke-linecap="round"/>
+                  <path d="M30 -66 Q46 -48 28 -20" fill="none" stroke="#e08a5e" stroke-width="14" stroke-linecap="round"/>
+                  <circle cx="-28" cy="-18" r="8" fill="#fbe3c2" stroke="#e0b98c" stroke-width="2"/>
+                  <circle cx="28" cy="-18" r="8" fill="#fbe3c2" stroke="#e0b98c" stroke-width="2"/>
+                  <g transform="translate(0,-112)"><g class="st-head">
+                    <circle r="42" fill="#fbe3c2" stroke="#e0b98c" stroke-width="3"/>
+                    <path d="M-42 -8 Q-46 -44 0 -46 Q46 -44 42 -8 Q24 -26 0 -26 Q-24 -26 -42 -8 Z" fill="#3a3230" stroke="#2a2422" stroke-width="2"/>
+                    <circle cx="-20" cy="-24" r="10" fill="#3a3230"/><circle cx="0" cy="-27" r="10" fill="#3a3230"/><circle cx="20" cy="-24" r="10" fill="#3a3230"/>
+                    <circle cx="-34" cy="-40" r="12" fill="#3a3230" stroke="#2a2422" stroke-width="2"/>
+                    <circle cx="34" cy="-40" r="12" fill="#3a3230" stroke="#2a2422" stroke-width="2"/>
+                    <circle cx="-34" cy="-30" r="4" fill="#c8442c"/><circle cx="34" cy="-30" r="4" fill="#c8442c"/>
+                    <path d="M-22 -14 q6 -4 12 -1 M10 -15 q6 -3 12 1" fill="none" stroke="#3a3230" stroke-width="2.5" stroke-linecap="round"/>
+                    <g class="st-blink">
+                      <circle cx="-16" cy="-2" r="5.5" fill="#3b2f28"/><circle cx="16" cy="-2" r="5.5" fill="#3b2f28"/>
+                      <circle cx="-14" cy="-4" r="1.8" fill="#fff"/><circle cx="18" cy="-4" r="1.8" fill="#fff"/>
+                    </g>
+                    <g class="st-eyes-happy"><path d="M-22 -2 q6 6 12 0 M10 -2 q6 6 12 0" fill="none" stroke="#3b2f28" stroke-width="3.5" stroke-linecap="round"/></g>
+                    <circle cx="-27" cy="8" r="6" fill="#f2a08a" opacity=".6"/><circle cx="27" cy="8" r="6" fill="#f2a08a" opacity=".6"/>
+                    <path class="st-mouth-smile" d="M-5 14 q5 5 10 0" fill="none" stroke="#a4552f" stroke-width="3" stroke-linecap="round"/>
+                    <circle class="st-mouth-o" cx="0" cy="15" r="5" fill="#a4552f"/>
+                    <path class="st-sweat" d="M36 -18 q6 9 0 12 q-6 -3 0 -12" fill="#9cd0e8" stroke="#6fa8c8" stroke-width="1.5"/>
+                  </g></g>
+                </g>
+                <g class="stud-stand">
+                  <ellipse cx="-14" cy="0" rx="11" ry="5" fill="#3a3230"/>
+                  <ellipse cx="14" cy="0" rx="11" ry="5" fill="#3a3230"/>
+                  <path d="M-40 0 C-42 -46 -34 -88 -24 -96 L24 -96 C34 -88 42 -46 40 0 Q0 8 -40 0 Z" fill="url(#robeStudG)" stroke="#b05e3a" stroke-width="3.5"/>
+                  <path d="M-36 -6 Q0 4 36 -6" fill="none" stroke="#c8442c" stroke-width="5" opacity=".9"/>
+                  <path d="M-11 -94 L0 -78 L11 -94" fill="none" stroke="#fbf0da" stroke-width="6" stroke-linecap="round"/>
+                  <rect x="-28" y="-52" width="56" height="9" rx="4" fill="#c8442c" opacity=".9"/>
+                  <path d="M-26 -78 Q-36 -64 -12 -58" fill="none" stroke="#e08a5e" stroke-width="13" stroke-linecap="round"/>
+                  <path d="M26 -78 Q36 -64 12 -58" fill="none" stroke="#e08a5e" stroke-width="13" stroke-linecap="round"/>
+                  <circle cx="-5" cy="-58" r="8" fill="#fbe3c2" stroke="#e0b98c" stroke-width="2"/>
+                  <circle cx="5" cy="-58" r="8" fill="#fbe3c2" stroke="#e0b98c" stroke-width="2"/>
+                  <g transform="translate(0,-128)">
+                    <circle r="42" fill="#fbe3c2" stroke="#e0b98c" stroke-width="3"/>
+                    <path d="M-42 -8 Q-46 -44 0 -46 Q46 -44 42 -8 Q24 -26 0 -26 Q-24 -26 -42 -8 Z" fill="#3a3230" stroke="#2a2422" stroke-width="2"/>
+                    <circle cx="-20" cy="-24" r="10" fill="#3a3230"/><circle cx="0" cy="-27" r="10" fill="#3a3230"/><circle cx="20" cy="-24" r="10" fill="#3a3230"/>
+                    <circle cx="-34" cy="-40" r="12" fill="#3a3230" stroke="#2a2422" stroke-width="2"/>
+                    <circle cx="34" cy="-40" r="12" fill="#3a3230" stroke="#2a2422" stroke-width="2"/>
+                    <circle cx="-34" cy="-30" r="4" fill="#c8442c"/><circle cx="34" cy="-30" r="4" fill="#c8442c"/>
+                    <path d="M-22 -14 q6 -4 12 -1 M10 -15 q6 -3 12 1" fill="none" stroke="#3a3230" stroke-width="2.5" stroke-linecap="round"/>
+                    <path d="M-22 -2 q6 6 12 0 M10 -2 q6 6 12 0" fill="none" stroke="#3b2f28" stroke-width="3.5" stroke-linecap="round"/>
+                    <circle cx="-27" cy="8" r="6" fill="#f2a08a" opacity=".6"/><circle cx="27" cy="8" r="6" fill="#f2a08a" opacity=".6"/>
+                    <path d="M-5 14 q5 5 10 0" fill="none" stroke="#a4552f" stroke-width="3" stroke-linecap="round"/>
+                  </g>
+                </g>
+              </g></g>
+            </g>
+
+            <g transform="translate(660,618)">
+              <g transform="translate(28,2)"><path class="cat-tail" d="M0 0 Q18 -6 16 -22" fill="none" stroke="#e8a35c" stroke-width="8" stroke-linecap="round"/></g>
+              <ellipse rx="30" ry="17" fill="#e8a35c" stroke="#c07a3a" stroke-width="3"/>
+              <path d="M-4 -14 q4 5 0 9 M8 -15 q4 5 0 10 M20 -12 q4 4 0 8" fill="none" stroke="#c07a3a" stroke-width="3.5" stroke-linecap="round"/>
+              <circle cx="-26" cy="-12" r="13" fill="#e8a35c" stroke="#c07a3a" stroke-width="3"/>
+              <path d="M-34 -21 l-3 -8 l8 3 M-18 -21 l3 -8 l-8 3" fill="#e8a35c" stroke="#c07a3a" stroke-width="2.5" stroke-linejoin="round"/>
+              <path d="M-32 -12 q3 3 6 0 M-22 -12 q3 3 6 0" fill="none" stroke="#7a4034" stroke-width="2" stroke-linecap="round"/>
+              <path d="M-28 -7 l2 2 l2 -2" fill="none" stroke="#c8442c" stroke-width="2" stroke-linecap="round"/>
+              <path d="M-40 -9 l-7 -1 M-40 -5 l-7 2 M-12 -9 l7 -1 M-12 -5 l7 2" stroke="#c07a3a" stroke-width="1.5" stroke-linecap="round"/>
+              <g class="cat-z"><text x="-8" y="-34" font-family="LXGW WenKai TC,serif" font-size="15" fill="#8a6a4a">z</text><text x="2" y="-46" font-family="LXGW WenKai TC,serif" font-size="19" fill="#8a6a4a">Z</text></g>
+            </g>
+
+            <g transform="translate(1075,585)"><g class="cane-move">
+              <rect x="-5" y="-148" width="10" height="148" rx="5" fill="#8a5a3b" stroke="#6d452c" stroke-width="2"/>
+              <path d="M-5 -148 Q-5 -166 12 -166 Q26 -166 26 -152" fill="none" stroke="#8a5a3b" stroke-width="10" stroke-linecap="round"/>
+              <rect x="-6" y="-96" width="12" height="8" rx="3" fill="#d9a441"/>
+            </g></g>
+            <circle class="cane-glow" cx="893" cy="522" r="38" fill="none" stroke="#e8b54a" stroke-width="3" stroke-dasharray="5 6"/>
+
+            <g class="lbl-cane"><line x1="930" y1="472" x2="902" y2="500" stroke="#c8442c" stroke-width="2.5" stroke-dasharray="4 4"/><circle cx="930" cy="455" r="18" fill="#c8442c" stroke="#e8b54a" stroke-width="2.5"/><text x="930" y="462" text-anchor="middle" font-family="LXGW WenKai TC,serif" font-size="19" fill="#fbf5e6">杖</text></g>
+            <g class="lbl-shoe"><line x1="985" y1="558" x2="985" y2="584" stroke="#c8442c" stroke-width="2.5" stroke-dasharray="4 4"/><circle cx="985" cy="540" r="18" fill="#c8442c" stroke="#e8b54a" stroke-width="2.5"/><text x="985" y="547" text-anchor="middle" font-family="LXGW WenKai TC,serif" font-size="19" fill="#fbf5e6">屨</text></g>
+            <g class="sun-arc"><path d="M880 165 Q945 205 962 296" fill="none" stroke="#e8b54a" stroke-width="3.5" stroke-dasharray="7 7" stroke-linecap="round"/><polygon points="954,290 970,292 960,306" fill="#e8b54a"/></g>
+
+            <g class="chip-s1"><rect x="488" y="60" width="224" height="40" rx="20" fill="#fbf5e6" stroke="#d9a441" stroke-width="2.5"/><text x="600" y="87" text-anchor="middle" font-family="LXGW WenKai TC,serif" font-size="19" fill="#6b5a4c">恭敬陪坐 ・ 執弟子禮</text></g>
+            <g class="chip-s2"><rect x="472" y="60" width="256" height="40" rx="20" fill="#fbf5e6" stroke="#d9a441" stroke-width="2.5"/><text x="600" y="87" text-anchor="middle" font-family="LXGW WenKai TC,serif" font-size="19" fill="#6b5a4c">欠伸＝打呵欠＋伸懶腰</text></g>
+            <g class="chip-s3"><rect x="466" y="60" width="268" height="40" rx="20" fill="#fbf5e6" stroke="#d9a441" stroke-width="2.5"/><text x="600" y="87" text-anchor="middle" font-family="LXGW WenKai TC,serif" font-size="19" fill="#6b5a4c">撰＝持 ・ 拿起拐杖與鞋</text></g>
+            <g class="chip-s4"><rect x="806" y="42" width="228" height="40" rx="20" fill="#fbf5e6" stroke="#d9a441" stroke-width="2.5"/><text x="920" y="69" text-anchor="middle" font-family="LXGW WenKai TC,serif" font-size="19" fill="#6b5a4c">蚤＝早 ・ 莫＝暮</text></g>
+            <g class="chip-s5"><rect x="478" y="60" width="244" height="40" rx="20" fill="#fbf5e6" stroke="#d9a441" stroke-width="2.5"/><text x="600" y="87" text-anchor="middle" font-family="LXGW WenKai TC,serif" font-size="19" fill="#6b5a4c">主動告辭 ・ 賓主盡歡</text></g>
+
+            <g class="bub-elder-tea"><rect x="730" y="330" width="150" height="46" rx="14" fill="#fbf5e6" stroke="#3b2f28" stroke-width="2.5"/><path d="M770 376 L782 396 L792 376 Z" fill="#fbf5e6" stroke="#3b2f28" stroke-width="2.5"/><text x="805" y="361" text-anchor="middle" font-family="LXGW WenKai TC,serif" font-size="21" fill="#3b2f28">請用茶～</text></g>
+            <g class="bub-stud-thanks"><rect x="298" y="330" width="170" height="46" rx="14" fill="#fbf5e6" stroke="#3b2f28" stroke-width="2.5"/><path d="M360 376 L372 396 L382 376 Z" fill="#fbf5e6" stroke="#3b2f28" stroke-width="2.5"/><text x="383" y="361" text-anchor="middle" font-family="LXGW WenKai TC,serif" font-size="21" fill="#3b2f28">多謝先生！</text></g>
+            <g class="bub-q"><circle cx="462" cy="428" r="22" fill="#fbf5e6" stroke="#3b2f28" stroke-width="2.5"/><circle cx="442" cy="456" r="5" fill="#fbf5e6" stroke="#3b2f28" stroke-width="2"/><circle cx="432" cy="470" r="3" fill="#fbf5e6" stroke="#3b2f28" stroke-width="1.5"/><text x="462" y="437" text-anchor="middle" font-family="LXGW WenKai TC,serif" font-size="25" fill="#c8442c">？</text></g>
+            <g class="bub-ex"><circle cx="462" cy="428" r="22" fill="#fbf5e6" stroke="#3b2f28" stroke-width="2.5"/><circle cx="442" cy="456" r="5" fill="#fbf5e6" stroke="#3b2f28" stroke-width="2"/><circle cx="432" cy="470" r="3" fill="#fbf5e6" stroke="#3b2f28" stroke-width="1.5"/><text x="462" y="437" text-anchor="middle" font-family="LXGW WenKai TC,serif" font-size="25" fill="#c8442c">！</text></g>
+            <g class="bub-stud-bye"><rect x="238" y="298" width="316" height="52" rx="16" fill="#fbf5e6" stroke="#3b2f28" stroke-width="2.5"/><path d="M380 350 L392 372 L402 350 Z" fill="#fbf5e6" stroke="#3b2f28" stroke-width="2.5"/><text x="396" y="332" text-anchor="middle" font-family="LXGW WenKai TC,serif" font-size="21" fill="#3b2f28">晚輩告退，您早些歇息！</text></g>
+            <g class="bub-elder-bye"><rect x="700" y="318" width="238" height="48" rx="15" fill="#fbf5e6" stroke="#3b2f28" stroke-width="2.5"/><path d="M800 366 L812 386 L822 366 Z" fill="#fbf5e6" stroke="#3b2f28" stroke-width="2.5"/><text x="819" y="350" text-anchor="middle" font-family="LXGW WenKai TC,serif" font-size="21" fill="#3b2f28">好孩子，路上慢些。</text></g>
+
+            <rect class="dusk-tint" x="0" y="0" width="1200" height="675" fill="#e8875a" style="mix-blend-mode:multiply" pointer-events="none"/>
+            <circle class="seal-ring" cx="600" cy="150" r="62" fill="none" stroke="#c8442c" stroke-width="4"/>
+            <g transform="translate(600,150)"><g class="end-seal">
+              <rect x="-46" y="-46" width="92" height="92" rx="10" fill="#c8442c" stroke="#a53522" stroke-width="3"/>
+              <rect x="-38" y="-38" width="76" height="76" rx="6" fill="none" stroke="#fbf5e6" stroke-width="2.5" opacity=".85"/>
+              <text x="0" y="-4" text-anchor="middle" font-family="LXGW WenKai TC,serif" font-size="36" fill="#fbf5e6">知</text>
+              <text x="0" y="34" text-anchor="middle" font-family="LXGW WenKai TC,serif" font-size="36" fill="#fbf5e6">禮</text>
+            </g></g>
+            <rect x="0" y="0" width="1200" height="675" fill="url(#vinG)" pointer-events="none"/>
+          </svg>
+          <span class="stage-tag" id="sceneChip">第壹幕 ・ 侍坐於君子</span>
+          <span class="stage-count" id="sceneCount">幕 1 / 5</span>
+          <div class="sub-box pop" id="subBox">
+            <div class="sub-o" id="subOriginal">侍坐於君子，</div>
+            <div class="sub-v" id="subVern">陪坐在長輩身邊時，要恭恭敬敬，專心陪伴。</div>
+          </div>
+          <div class="poster" id="poster">
+            <button class="poster-btn" id="btnStart" aria-label="開始播放動畫">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg>
+            </button>
+            <p>點此開演 ・ 五幕動畫 ・ 附配樂</p>
+          </div>
+          <div class="end-card" id="endCard">
+            <div class="end-inner">
+              <div class="end-seal-txt">劇終 ・ 知禮</div>
+              <p>察言觀色，體貼入微——<br>在對的時機道別，是最好的禮貌。</p>
+              <div class="end-btns">
+                <button class="btn btn-p" id="btnAgain"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>再看一次</button>
+                <a class="btn btn-g" href="#meaning">讀白話解說</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="controls">
+          <div class="ctl-row">
+            <div class="ctl-group" role="group" aria-label="播放控制">
+              <button class="tbtn" id="btnPrev" title="上一幕" aria-label="上一幕"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h2.5v14H6z"/><path d="M20 5v14L9.5 12z"/></svg></button>
+              <button class="tbtn play" id="btnPlay" title="播放／暫停" aria-label="播放或暫停">
+                <svg class="play-ring" viewBox="0 0 68 68"><circle id="playRing" cx="34" cy="34" r="31"/></svg>
+                <svg id="icoPlay" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg>
+                <svg id="icoPause" viewBox="0 0 24 24" fill="currentColor" style="display:none"><path d="M6.5 4.5h4v15h-4zM13.5 4.5h4v15h-4z"/></svg>
+              </button>
+              <button class="tbtn" id="btnNext" title="下一幕" aria-label="下一幕"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M15.5 5H18v14h-2.5z"/><path d="M4 5v14l10.5-7z"/></svg></button>
+              <button class="tbtn" id="btnReplay" title="從頭播放" aria-label="從頭播放"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg></button>
+              <span class="time-lbl" id="timeLabel">00:00 / 00:45</span>
+            </div>
+            <div class="timeline" id="timeline" role="group" aria-label="五幕時間軸"></div>
+          </div>
+          <div class="ctl-row">
+            <div class="ctl-group">
+              <span class="ctl-label">速度</span>
+              <select class="paper-sel" id="selSpeed" aria-label="播放速度">
+                <option value="0.75">慢 0.75×</option>
+                <option value="1" selected>適中 1×</option>
+                <option value="1.25">快 1.25×</option>
+                <option value="1.5">飛快 1.5×</option>
+              </select>
+            </div>
+            <div class="ctl-group">
+              <span class="ctl-label">字幕</span>
+              <label class="switch"><input type="checkbox" id="tglSubs" checked><i></i></label>
+            </div>
+            <div class="ctl-group">
+              <button class="music-btn" id="btnMusic" aria-pressed="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+                <span id="btnMusicTxt">配樂・開</span>
+              </button>
+              <input type="range" class="vol" id="rngVol" min="0" max="100" value="80" aria-label="配樂音量">
+            </div>
+            <div class="ctl-group" style="margin-left:auto">
+              <span class="ctl-label" style="letter-spacing:1px">空白鍵播放 ・ ←→ 換幕</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="narrator reveal" aria-live="polite">
+        <div class="nar-head">
+          <svg viewBox="0 0 64 64" aria-hidden="true">
+            <circle cx="30" cy="36" r="21" fill="#fbe3c2" stroke="#e0b98c" stroke-width="2.5"/>
+            <path d="M10 30 Q8 12 30 11 Q52 12 50 30 Q40 20 30 20 Q20 20 10 30 Z" fill="#3a3230"/>
+            <rect x="24" y="4" width="12" height="9" rx="3" fill="#3a3230"/>
+            <path d="M4 26 l8 -3 M56 26 l-8 -3" stroke="#3a3230" stroke-width="4" stroke-linecap="round"/>
+            <path d="M20 36 q4 4 8 0 M34 36 q4 4 8 0" fill="none" stroke="#3b2f28" stroke-width="2.6" stroke-linecap="round"/>
+            <circle cx="17" cy="43" r="3.6" fill="#f2a08a" opacity=".6"/><circle cx="43" cy="43" r="3.6" fill="#f2a08a" opacity=".6"/>
+            <path d="M26 46 q4 4 8 0" fill="none" stroke="#a4552f" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M46 52 L62 40 L60 56 Z" fill="#c8442c" stroke="#a53522" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M50 50 L60 44 M52 53 L60 49" stroke="#e8b54a" stroke-width="1.6"/>
+          </svg>
+          <div><b>說書人 ・ 小禮</b><small>逐幕為你說解</small></div>
+        </div>
+        <span class="nar-scene" id="narScene">第壹幕 ・ 侍坐</span>
+        <div class="nar-o" id="narOriginal">侍坐於君子，</div>
+        <div class="nar-v"><span id="narVern"></span><span class="caret" id="narCaret"></span></div>
+        <div class="nar-tip"><b>本幕看點</b><br><span id="narTip"></span></div>
+        <button class="btn btn-g nar-link" id="narLink">注釋此句 →</button>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<svg class="divider" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><use href="#wavePath" fill="currentColor" opacity=".4" transform="translate(0,-7)"/><use href="#wavePath" fill="currentColor"/></svg>
+
+<!-- ================= CLASSIC ================= -->
+<section id="classic" class="sec">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-num">貳</span>
+      <h2>原文注釋 ・ 逐句細讀</h2>
+      <span class="time-chip">午時 ・ 研墨</span>
+      <p class="sec-sub">點選卷軸上任一句，右側即展開注音與注釋；也可一鍵跳到該幕動畫。</p>
+    </div>
+    <div class="classic-grid">
+      <div class="scroll-board reveal">
+        <div class="rod" aria-hidden="true"></div>
+        <div class="quote-cols" id="quoteCols" role="tablist" aria-label="原文五句"></div>
+        <div class="rod" aria-hidden="true"></div>
+        <p class="q-hint">◈ 直排由右至左誦讀 ・ 點選句子看注釋 ◈</p>
+        <div class="q-actions">
+          <button class="btn btn-g" id="btnCopy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>複製原文</button>
+          <button class="btn btn-p" id="btnRecite"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg>從頭演一遍</button>
+        </div>
+      </div>
+      <aside class="ann-card reveal" id="annCard">
+        <div class="ann-top">
+          <span class="ann-icon" id="annIcon"></span>
+          <div>
+            <div class="ann-title" id="annTitle">欠伸</div>
+            <div class="ann-zh" id="annZh">ㄑㄧㄢˋ ㄕㄣ</div>
+          </div>
+        </div>
+        <p class="ann-mean" id="annMean"></p>
+        <p class="ann-detail" id="annDetail"></p>
+        <button class="btn btn-p ann-scene" id="annScene">▶ 演出此幕</button>
+        <div class="tj-chips">
+          <span class="tj-chip">蚤 → 早</span>
+          <span class="tj-chip">莫 → 暮</span>
+        </div>
+        <p class="src-note">出典：《禮記・曲禮上》。鄭玄注：「撰，猶持也。」短短二十餘字，把「讀空氣」寫成了溫柔的禮：覺察長者的倦容，主動告退，不使對方為難。</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<svg class="divider" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><use href="#wavePath" fill="currentColor" opacity=".4" transform="translate(0,-7)"/><use href="#wavePath" fill="currentColor"/></svg>
+
+<!-- ================= MEANING ================= -->
+<section id="meaning" class="sec">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-num">參</span>
+      <h2>白話解說 ・ 古禮今用</h2>
+      <span class="time-chip">未時 ・ 品茗</span>
+      <p class="sec-sub">兩千年前的作客指南，其實是一份「體貼說明書」。</p>
+    </div>
+    <div class="mean-grid">
+      <div class="mean-left reveal">
+        <div class="trans-card">
+          <h3>整句白話翻譯</h3>
+          <p>陪同長輩坐著談話時，若看見長輩<b>打呵欠、伸懶腰</b>，或是<b>拿起拐杖、鞋子</b>，又或<b>望著太陽查看天色早晚</b>，就表示長輩累了、或另有安排；這時陪坐的晚輩應當<b>主動起身，禮貌地請求告退</b>，不再叨擾。</p>
+        </div>
+        <div class="fact-card">
+          <h4>◈ 你知道嗎</h4>
+          <p>「蚤」通「早」、「莫」通「暮」，這叫<b>通假字</b>——古人寫字時借用同音字。古人沒有時鐘，以太陽位置判斷時辰，「視日蚤莫」就是古代版的「低頭看錶」。《曲禮》是《禮記》首篇，專記日常起居的禮節細節。</p>
+        </div>
+      </div>
+      <div class="mean-right">
+        <div class="insight ins-1 reveal">
+          <span class="ins-icon"><svg viewBox="0 0 64 64"><circle cx="32" cy="34" r="22" fill="#f8ddb8" stroke="#dfb98d" stroke-width="2.5"/><path d="M18 28 l8 3 l-8 3 M46 28 l-8 3 l8 3" fill="none" stroke="#3b2f28" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="32" cy="42" rx="7" ry="9" fill="#7a4034"/><ellipse cx="32" cy="46" rx="4" ry="3" fill="#e08a80"/><path d="M52 12 q4 5 3 10 M58 18 q2 4 1 7" fill="none" stroke="#d9a441" stroke-width="2.4" stroke-linecap="round"/><text x="8" y="16" font-family="LXGW WenKai TC,serif" font-size="14" fill="#c8442c">呵</text></svg></span>
+          <div><h4>察言觀色</h4><p>呵欠、拿杖、看天色，都是無聲的訊號。讀懂身體語言，比追問「您累了嗎？」更貼心，也更不失禮。</p></div>
+        </div>
+        <div class="insight ins-2 reveal">
+          <span class="ins-icon"><svg viewBox="0 0 64 64"><path d="M22 52 L34 14 Q35 6 43 7" fill="none" stroke="#8a5a3b" stroke-width="5" stroke-linecap="round"/><rect x="26" y="30" width="9" height="5" rx="2" fill="#d9a441" transform="rotate(-72 30 32)"/><path d="M14 54 L36 54 Q42 54 42 49 Q42 44 35 44 L20 44 Q14 44 14 50 Z" fill="#4a5f8a" stroke="#37476a" stroke-width="2.2"/><circle cx="41" cy="44" r="3.4" fill="#d9a441"/><path d="M48 20 l6 -6 M50 28 l8 -2" stroke="#e8b54a" stroke-width="2.4" stroke-linecap="round"/></svg></span>
+          <div><h4>體貼入微</h4><p>不讓長輩為難開口逐客，把「告辭的主動權」留給自己。禮的本質不是規矩，而是替對方著想的溫柔。</p></div>
+        </div>
+        <div class="insight ins-3 reveal">
+          <span class="ins-icon"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="24" fill="#f6ecc9" stroke="#8a5a3b" stroke-width="3"/><path d="M10 40 Q22 32 32 39 Q44 32 54 40 L54 52 L10 52 Z" fill="#7fa88b"/><circle cx="38" cy="38" r="9" fill="#f28c3a" stroke="#d96a2e" stroke-width="2"/><path d="M38 22 v5 M52 30 l-4 3 M24 30 l4 3" stroke="#e8b54a" stroke-width="2.6" stroke-linecap="round"/><path d="M16 20 q3 -4 6 0 q3 -4 6 0" fill="none" stroke="#3b2f28" stroke-width="2" stroke-linecap="round"/></svg></span>
+          <div><h4>賓主盡歡</h4><p>在氣氛正好時道別，留下餘韻與想念。見好就收的告辭，讓下一次相見更歡喜——這是人情的留白。</p></div>
+        </div>
+        <div class="modern-card reveal">
+          <h4>◈ 現代小劇場 ・ 古今對照</h4>
+          <div class="mod-row">
+            <div class="mod-old"><small>古人</small>視日蚤莫</div>
+            <div class="mod-arrow">→</div>
+            <div class="mod-new"><small>今天</small>主人悄悄看錶、瞄一眼手機時間</div>
+          </div>
+          <div class="mod-row">
+            <div class="mod-old"><small>古人</small>撰杖屨</div>
+            <div class="mod-arrow">→</div>
+            <div class="mod-new"><small>今天</small>主人起身收拾茶杯、整理桌面</div>
+          </div>
+          <div class="mod-row">
+            <div class="mod-old"><small>古人</small>侍坐者請出矣</div>
+            <div class="mod-arrow">→</div>
+            <div class="mod-new"><small>今天</small>「今天先聊到這兒，改天再聚！」主動告辭</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<svg class="divider" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true" style="color:#33405f;margin-bottom:-2px"><use href="#wavePath" fill="currentColor" opacity=".5" transform="translate(0,-7)"/><use href="#wavePath" fill="currentColor"/></svg>
+
+<!-- ================= QUIZ ================= -->
+<section id="quiz" class="sec">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-num">肆</span>
+      <h2 style="color:#f3e9d2">禮記學堂 ・ 小測驗</h2>
+      <span class="time-chip">暮時 ・ 點燈</span>
+      <p class="sec-sub">天色已暮，點起燈籠驗收一下——四題小考，看看你能否拿到「知禮」印章！</p>
+    </div>
+    <div class="quiz-shell reveal">
+      <div class="quiz-dots" id="quizDots" aria-hidden="true"></div>
+      <div class="quiz-card" id="quizBox" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <svg class="divider" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><use href="#wavePath" fill="currentColor"/></svg>
+  <div class="foot-in">
+    <div class="foot-brand">
+      <span class="brand-seal">禮</span>
+      <span><b>侍坐之禮 · 古禮小劇場</b><small>一頁讀懂《禮記》的溫柔</small></span>
+    </div>
+    <p class="foot-quote">「侍坐於君子，君子欠伸，撰杖屨，<br>視日蚤莫，侍坐者請出矣。」</p>
+    <div class="foot-meta">
+      出典：《禮記・曲禮上》 ・ 鄭玄注<br>
+      <span class="tj-chip">蚤 → 早</span> <span class="tj-chip">莫 → 暮</span><br>
+      SVG 手繪動畫 ・ Web Audio 古風配樂
+    </div>
+  </div>
+  <div class="foot-base">禮，始於體貼 ・ 願每一次告辭，都恰到好處</div>
+</footer>
+
+<button id="btnTop" aria-label="回到頂部">頂</button>
+<div id="toast" role="status"></div>
+
+<script>
+(function(){
+"use strict";
+var $id=function(x){return document.getElementById(x);};
+var reducedMotion=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* ================= DATA ================= */
+var STORY=[
+ {num:"壹",name:"侍坐",title:"侍坐於君子",original:"侍坐於君子，",vern:"陪坐在長輩身邊時，要恭恭敬敬，專心陪伴。",tip:"晚輩陪坐，腰背挺直、雙手置膝，眼神專注，靜候長者說話。",dur:9,enter:"chime",cues:[{t:1.7,f:"pop"},{t:4.8,f:"pop2"}]},
+ {num:"貳",name:"欠伸",title:"君子欠伸",original:"君子欠伸，",vern:"這時，長輩打起了呵欠、伸起懶腰——他有點累了。",tip:"呵欠與懶腰，是身體發出的「我累了」訊號，小書生注意到了。",dur:8,enter:null,cues:[{t:1.3,f:"yawn"},{t:2.8,f:"pop"},{t:3.2,f:"pop2"}]},
+ {num:"參",name:"撰杖屨",title:"撰杖屨",original:"撰杖屨，",vern:"接著，長輩伸手拿起了拐杖和鞋子，似乎想起身走動了。",tip:"手一碰拐杖與鞋，就是準備起身的意思——第二個無聲訊號。",dur:8.5,enter:"pluckNote",cues:[{t:2.3,f:"pop"},{t:2.6,f:"pluckNote"},{t:3.1,f:"pop2"},{t:3.7,f:"pluckNote"}]},
+ {num:"肆",name:"視日蚤莫",title:"視日蚤莫",original:"視日蚤莫，",vern:"他又抬頭望向窗外，看看太陽，打量天色是早還是晚。",tip:"古人看太陽計時，如同今人低頭看錶。「蚤」通早、「莫」通暮。",dur:8.5,enter:"glissDown",cues:[{t:1.7,f:"birds"},{t:2.2,f:"chime"}]},
+ {num:"伍",name:"請出",title:"侍坐者請出矣",original:"侍坐者請出矣。",vern:"陪坐的人看在眼裡，便主動起身行禮：「天色不早，晚輩先告退了！」",tip:"不等主人開口，主動告辭，賓主盡歡——體貼，是最好的禮貌。",dur:11,enter:"pop2",cues:[{t:0.7,f:"pop"},{t:2.5,f:"pop2"},{t:3.6,f:"steps"},{t:8.1,f:"stamp"}]}
+];
+var TOTAL_DUR=STORY.reduce(function(a,b){return a+b.dur;},0);
+var ICONS={
+ bow:'<svg viewBox="0 0 64 64"><circle cx="40" cy="18" r="11" fill="#fbe3c2" stroke="#e0b98c" stroke-width="2.2"/><path d="M31 14 Q30 6 40 6 Q50 6 49 14 Q44 10 40 10 Q35 10 31 14 Z" fill="#3a3230"/><circle cx="33" cy="7" r="3.4" fill="#3a3230"/><circle cx="47" cy="7" r="3.4" fill="#3a3230"/><path d="M28 52 C26 40 30 32 36 29 L46 33 C50 38 50 46 48 52 Q38 56 28 52 Z" fill="#f2b48c" stroke="#b05e3a" stroke-width="2.4"/><path d="M36 34 Q28 38 24 44" fill="none" stroke="#e08a5e" stroke-width="6" stroke-linecap="round"/><circle cx="23" cy="45" r="4" fill="#fbe3c2" stroke="#e0b98c" stroke-width="1.6"/><path d="M12 24 q3 -5 6 0 M10 32 q3 -5 6 0" fill="none" stroke="#d9a441" stroke-width="2.2" stroke-linecap="round"/></svg>',
+ yawn:'<svg viewBox="0 0 64 64"><circle cx="32" cy="34" r="22" fill="#f8ddb8" stroke="#dfb98d" stroke-width="2.5"/><path d="M18 28 l8 3 l-8 3 M46 28 l-8 3 l8 3" fill="none" stroke="#3b2f28" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="32" cy="42" rx="7" ry="9" fill="#7a4034"/><ellipse cx="32" cy="46" rx="4" ry="3" fill="#e08a80"/><path d="M52 12 q4 5 3 10 M58 18 q2 4 1 7" fill="none" stroke="#d9a441" stroke-width="2.4" stroke-linecap="round"/><text x="8" y="16" font-family="LXGW WenKai TC,serif" font-size="14" fill="#c8442c">呵</text></svg>',
+ cane:'<svg viewBox="0 0 64 64"><path d="M22 52 L34 14 Q35 6 43 7" fill="none" stroke="#8a5a3b" stroke-width="5" stroke-linecap="round"/><rect x="26" y="30" width="9" height="5" rx="2" fill="#d9a441" transform="rotate(-72 30 32)"/><path d="M14 54 L36 54 Q42 54 42 49 Q42 44 35 44 L20 44 Q14 44 14 50 Z" fill="#4a5f8a" stroke="#37476a" stroke-width="2.2"/><circle cx="41" cy="44" r="3.4" fill="#d9a441"/><path d="M48 20 l6 -6 M50 28 l8 -2" stroke="#e8b54a" stroke-width="2.4" stroke-linecap="round"/></svg>',
+ sun:'<svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="24" fill="#f6ecc9" stroke="#8a5a3b" stroke-width="3"/><path d="M10 40 Q22 32 32 39 Q44 32 54 40 L54 52 L10 52 Z" fill="#7fa88b"/><circle cx="38" cy="38" r="9" fill="#f28c3a" stroke="#d96a2e" stroke-width="2"/><path d="M38 22 v5 M52 30 l-4 3 M24 30 l4 3" stroke="#e8b54a" stroke-width="2.6" stroke-linecap="round"/><path d="M16 20 q3 -4 6 0 q3 -4 6 0" fill="none" stroke="#3b2f28" stroke-width="2" stroke-linecap="round"/></svg>',
+ door:'<svg viewBox="0 0 64 64"><rect x="14" y="8" width="36" height="48" rx="3" fill="#8a5a3b" stroke="#6d452c" stroke-width="2.4"/><rect x="19" y="13" width="26" height="43" fill="#f4c26b"/><path d="M19 40 Q28 34 34 39 Q40 34 45 39 L45 56 L19 56 Z" fill="#8a76a8"/><circle cx="38" cy="22" r="5" fill="#f7c948"/><rect x="19" y="13" width="13" height="43" fill="#b07a45" stroke="#8a5a3b" stroke-width="2"/><line x1="25" y1="13" x2="25" y2="56" stroke="#8a5a3b" stroke-width="2"/><circle cx="29" cy="35" r="2.4" fill="#d9a441"/><path d="M52 20 l6 -4 M53 30 l7 -1" stroke="#e8b54a" stroke-width="2.4" stroke-linecap="round"/></svg>'
+};
+var PHRASES=[
+ {col:"侍坐於君子，",title:"侍坐",zh:"ㄕˋ ㄗㄨㄛˋ",mean:"晚輩陪同長輩而坐，姿態恭敬。",detail:"「侍」是陪侍、服侍。陪坐時腰背挺直、雙手置膝、專注聆聽，不喧賓奪主，是弟子之禮。",scene:0,icon:"bow"},
+ {col:"君子欠伸，",title:"欠伸",zh:"ㄑㄧㄢˋ ㄕㄣ",mean:"打呵欠（欠）、伸懶腰（伸）。",detail:"這是身體發出的第一個疲倦訊號。長者不好意思直說「我累了」，晚輩要看在眼裡、記在心上。",scene:1,icon:"yawn"},
+ {col:"撰杖屨，",title:"撰杖屨",zh:"ㄓㄨㄢˋ ㄓㄤˋ ㄐㄩˋ",mean:"撰＝持、拿；杖＝拐杖；屨＝鞋子。",detail:"鄭玄注：「撰，猶持也。」長輩拿起拐杖與鞋，表示準備起身走動，也可能是含蓄的送客訊號。",scene:2,icon:"cane"},
+ {col:"視日蚤莫，",title:"視日蚤莫",zh:"ㄕˋ ㄖˋ ㄗㄠˇ ㄇㄨˋ",mean:"看太陽，辨別天色是早（蚤）還是晚（莫）。",detail:"「蚤」通「早」、「莫」通「暮」，皆為通假字。古人以太陽計時，抬頭看日頭，就是今人低頭看錶。",scene:3,icon:"sun"},
+ {col:"侍坐者請出矣。",title:"請出",zh:"ㄑㄧㄥˇ ㄔㄨ",mean:"陪坐的晚輩應主動請求告退。",detail:"不等主人開口，先行起身行禮告辭，把體貼留給對方——賓主盡歡，餘韻悠長，下次相見更歡喜。",scene:4,icon:"door"}
+];
+var QUESTIONS=[
+ {q:"「君子欠伸」的「欠伸」是指什麼？",opts:["打呵欠、伸懶腰","欠錢伸手求助","練拳暖身伸展","彎腰撿東西"],a:0,why:"「欠」是打呵欠，「伸」是伸懶腰，都是長者疲倦的第一個訊號。"},
+ {q:"「撰杖屨」的「屨」（ㄐㄩˋ）指的是什麼？",opts:["帽子","拐杖","鞋子","茶杯"],a:2,why:"「屨」是鞋子，「撰」是拿。拿起拐杖與鞋，就是準備起身的意思。"},
+ {q:"「視日蚤莫」的「莫」，通哪個字？",opts:["暮（傍晚）","摸","墓","默"],a:0,why:"「莫」通「暮」，傍晚；「蚤」通「早」。看太陽辨識早晚，是古代版的看時鐘。"},
+ {q:"作客時發現主人頻頻看時間，最有禮的做法是？",opts:["繼續聊到深夜","裝作沒看見","主動起身告辭","問主人是不是很無聊"],a:2,why:"讀懂訊號、主動告辭，不讓主人為難開口——正是本章「侍坐者請出矣」的精神。"}
+];
+var QUOTE_FULL="侍坐於君子，君子欠伸，撰杖屨，視日蚤莫，侍坐者請出矣。——《禮記・曲禮上》";
+
+/* ================= ELEMENTS ================= */
+var stageSvg=$id("stageSvg"),stageWrap=$id("stageWrap"),poster=$id("poster"),endCard=$id("endCard");
+var subBox=$id("subBox"),subOriginal=$id("subOriginal"),subVern=$id("subVern");
+var sceneChip=$id("sceneChip"),sceneCount=$id("sceneCount"),timeLabel=$id("timeLabel"),playRing=$id("playRing");
+var btnPlay=$id("btnPlay"),btnPrev=$id("btnPrev"),btnNext=$id("btnNext"),btnReplay=$id("btnReplay");
+var icoPlay=$id("icoPlay"),icoPause=$id("icoPause"),timeline=$id("timeline");
+var narScene=$id("narScene"),narOriginal=$id("narOriginal"),narVern=$id("narVern"),narTip=$id("narTip"),narLink=$id("narLink");
+var heroArt=$id("heroArt"),btnTop=$id("btnTop"),toastEl=$id("toast");
+
+/* ================= AUDIO ================= */
+var audioCtx=null,masterGain=null,musicGain=null,sfxGain=null,musicTimer=null,nextNoteTime=0,stepIndex=0;
+var isMuted=false,volLevel=0.8;
+var SCALE=[1,1.125,1.25,1.5,1.6667,2,2.25,2.5];
+var MELODY=[0,null,2,null,4,null,3,null,2,null,0,null,1,null,2,null,4,null,5,null,7,null,5,null,4,null,3,null,2,null,1,null];
+function ensureAudio(){
+  if(!audioCtx){
+    var Ctor=window.AudioContext||window.webkitAudioContext;
+    if(!Ctor)return;
+    audioCtx=new Ctor();
+    masterGain=audioCtx.createGain();masterGain.gain.value=isMuted?0:1;masterGain.connect(audioCtx.destination);
+    musicGain=audioCtx.createGain();musicGain.gain.value=volLevel*0.5;musicGain.connect(masterGain);
+    sfxGain=audioCtx.createGain();sfxGain.gain.value=0.9;sfxGain.connect(masterGain);
+    nextNoteTime=audioCtx.currentTime+0.15;
+    musicTimer=setInterval(scheduleMusic,110);
+  }
+  if(audioCtx.state==="suspended"){audioCtx.resume();}
+}
+function pluck(freq,t,vel,dur,dest){
+  if(!audioCtx)return;
+  var o=audioCtx.createOscillator();o.type="triangle";o.frequency.value=freq;o.detune.value=Math.random()*8-4;
+  var o2=audioCtx.createOscillator();o2.type="sine";o2.frequency.value=freq*2;
+  var g=audioCtx.createGain(),g2=audioCtx.createGain(),flt=audioCtx.createBiquadFilter();
+  flt.type="lowpass";flt.frequency.value=2200;
+  g.gain.setValueAtTime(0.0001,t);g.gain.linearRampToValueAtTime(vel,t+0.012);g.gain.exponentialRampToValueAtTime(0.0001,t+dur);
+  g2.gain.setValueAtTime(0.0001,t);g2.gain.linearRampToValueAtTime(vel*0.25,t+0.01);g2.gain.exponentialRampToValueAtTime(0.0001,t+dur*0.6);
+  o.connect(g);o2.connect(g2);g.connect(flt);g2.connect(flt);flt.connect(dest||musicGain);
+  o.start(t);o2.start(t);o.stop(t+dur+0.1);o2.stop(t+dur+0.1);
+}
+function drone(freq,t){
+  if(!audioCtx)return;
+  var o=audioCtx.createOscillator();o.type="sine";o.frequency.value=freq;
+  var g=audioCtx.createGain();
+  g.gain.setValueAtTime(0.0001,t);g.gain.linearRampToValueAtTime(0.05,t+0.5);g.gain.exponentialRampToValueAtTime(0.0001,t+3);
+  o.connect(g);g.connect(musicGain);o.start(t);o.stop(t+3.2);
+}
+function scheduleMusic(){
+  if(!audioCtx)return;
+  if(nextNoteTime<audioCtx.currentTime-0.1){nextNoteTime=audioCtx.currentTime+0.05;}
+  while(nextNoteTime<audioCtx.currentTime+0.4){
+    var deg=MELODY[stepIndex];
+    if(deg!==null){
+      var f=261.63*SCALE[deg];
+      pluck(f,nextNoteTime,0.15+Math.random()*0.05,1.6);
+      if(Math.random()<0.3){pluck(f*2,nextNoteTime+0.21,0.045,1.2);}
+    }
+    if(stepIndex%8===0){drone(stepIndex%16===0?130.81:98,nextNoteTime);}
+    stepIndex=(stepIndex+1)%32;nextNoteTime+=0.42;
+  }
+}
+function slideTone(f0,f1,dur,vel){
+  if(!audioCtx)return;
+  var t=audioCtx.currentTime+0.02;
+  var o=audioCtx.createOscillator();o.type="sine";
+  o.frequency.setValueAtTime(f0,t);o.frequency.exponentialRampToValueAtTime(f1,t+dur);
+  var g=audioCtx.createGain();
+  g.gain.setValueAtTime(0.0001,t);g.gain.linearRampToValueAtTime(vel,t+0.06);g.gain.exponentialRampToValueAtTime(0.0001,t+dur);
+  o.connect(g);g.connect(sfxGain);o.start(t);o.stop(t+dur+0.1);
+}
+function sfxNow(){return audioCtx?audioCtx.currentTime+0.02:0;}
+var sfx={
+  chime:function(){var t=sfxNow();pluck(1046.5,t,0.13,2,sfxGain);pluck(1568,t+0.12,0.07,1.6,sfxGain);},
+  pop:function(){pluck(880,sfxNow(),0.12,0.5,sfxGain);},
+  pop2:function(){pluck(659.25,sfxNow(),0.12,0.5,sfxGain);},
+  pluckNote:function(){pluck(523.25,sfxNow(),0.14,1,sfxGain);},
+  yawn:function(){slideTone(620,300,0.9,0.11);},
+  glissDown:function(){var t=sfxNow();[784,659.25,523.25,392,329.63].forEach(function(f,k){pluck(f,t+k*0.07,0.1,0.9,sfxGain);});},
+  birds:function(){var t=sfxNow();pluck(1318.5,t,0.07,0.4,sfxGain);pluck(1568,t+0.15,0.06,0.4,sfxGain);},
+  steps:function(){var t=sfxNow();for(var k=0;k<4;k++){pluck(392,t+k*0.3,0.05,0.25,sfxGain);}},
+  stamp:function(){slideTone(110,55,0.28,0.3);pluck(261.63,sfxNow(),0.1,0.6,sfxGain);},
+  correct:function(){var t=sfxNow();[523.25,659.25,783.99].forEach(function(f,k){pluck(f,t+k*0.09,0.14,0.9,sfxGain);});},
+  wrong:function(){slideTone(220,168,0.35,0.12);},
+  fanfare:function(){var t=sfxNow();[523.25,659.25,783.99,1046.5,1318.5].forEach(function(f,k){pluck(f,t+k*0.09,0.13,1.1,sfxGain);});}
+};
+function syncMusicUI(){
+  var label=isMuted?"配樂・關":"配樂・開";
+  $id("navMusicTxt").textContent=label;$id("btnMusicTxt").textContent=label;
+  $id("navMusic").classList.toggle("off",isMuted);$id("btnMusic").classList.toggle("off",isMuted);
+  $id("navMusic").setAttribute("aria-pressed",String(!isMuted));$id("btnMusic").setAttribute("aria-pressed",String(!isMuted));
+}
+function setMuted(m){
+  isMuted=m;
+  if(audioCtx&&masterGain){masterGain.gain.setTargetAtTime(m?0:1,audioCtx.currentTime,0.04);}
+  syncMusicUI();
+}
+$id("navMusic").addEventListener("click",function(){if(isMuted){ensureAudio();}setMuted(!isMuted);});
+$id("btnMusic").addEventListener("click",function(){if(isMuted){ensureAudio();}setMuted(!isMuted);});
+$id("rngVol").addEventListener("input",function(){
+  volLevel=this.value/100;
+  if(audioCtx&&musicGain){musicGain.gain.setTargetAtTime(volLevel*0.5,audioCtx.currentTime,0.05);}
+});
+document.addEventListener("pointerdown",function(){ensureAudio();},{once:true});
+document.addEventListener("visibilitychange",function(){
+  if(!audioCtx)return;
+  if(document.hidden){audioCtx.suspend();}else{audioCtx.resume();}
+});
+
+/* ================= PETALS ================= */
+var petalCanvas=$id("petals"),pctx=petalCanvas.getContext("2d");
+var pw=0,ph=0,petalsArr=[],burstArr=[];
+var PETAL_COLORS=["#e8a0b4","#f2b48c","#e8c06a","#d98a9e"];
+function resizePetals(){
+  var dpr=Math.min(window.devicePixelRatio||1,1.75);
+  pw=window.innerWidth;ph=window.innerHeight;
+  petalCanvas.width=Math.round(pw*dpr);petalCanvas.height=Math.round(ph*dpr);
+  petalCanvas.style.width=pw+"px";petalCanvas.style.height=ph+"px";
+  pctx.setTransform(dpr,0,0,dpr,0,0);
+}
+function initPetals(){
+  resizePetals();
+  var n=reducedMotion?8:26;
+  for(var k=0;k<n;k++){
+    petalsArr.push({x:Math.random()*pw,y:Math.random()*ph,s:4+Math.random()*5,vy:14+Math.random()*22,ph:Math.random()*6.28,sway:12+Math.random()*18,rot:Math.random()*6.28,vr:(Math.random()-0.5)*1.4,c:PETAL_COLORS[k%4],a:0.32+Math.random()*0.34});
+  }
+}
+function petalBurst(x,y,n){
+  for(var k=0;k<n;k++){
+    burstArr.push({x:x,y:y,vx:(Math.random()-0.5)*340,vy:-90-Math.random()*230,rot:Math.random()*6.28,vr:(Math.random()-0.5)*8,s:4+Math.random()*5,c:PETAL_COLORS[k%4],life:1,decay:0.45+Math.random()*0.35});
+  }
+}
+function drawPetal(p,alpha){
+  pctx.save();pctx.translate(p.x,p.y);pctx.rotate(p.rot);pctx.globalAlpha=alpha;
+  pctx.fillStyle=p.c;pctx.beginPath();pctx.ellipse(0,0,p.s,p.s*0.55,0,0,6.2832);pctx.fill();
+  pctx.globalAlpha=alpha*0.5;pctx.fillStyle="#fbf5e6";pctx.beginPath();pctx.ellipse(-p.s*0.25,-p.s*0.12,p.s*0.32,p.s*0.18,0,0,6.2832);pctx.fill();
+  pctx.restore();
+}
+function petalsStep(dt,time){
+  pctx.clearRect(0,0,pw,ph);
+  var k,p;
+  for(k=0;k<petalsArr.length;k++){
+    p=petalsArr[k];
+    p.y+=p.vy*dt;p.x+=Math.sin(time*0.7+p.ph)*p.sway*dt;p.rot+=p.vr*dt;
+    if(p.y>ph+24){p.y=-24;p.x=Math.random()*pw;}
+    if(p.x>pw+30)p.x=-20;if(p.x<-30)p.x=pw+20;
+    drawPetal(p,p.a);
+  }
+  for(k=burstArr.length-1;k>=0;k--){
+    p=burstArr[k];
+    p.vy+=170*dt;p.x+=p.vx*dt;p.y+=p.vy*dt;p.rot+=p.vr*dt;p.life-=p.decay*dt;
+    if(p.life<=0){burstArr.splice(k,1);continue;}
+    drawPetal(p,Math.max(0,Math.min(1,p.life))*0.9);
+  }
+}
+window.addEventListener("resize",resizePetals);
+initPetals();
+function burstAtSeal(){
+  var r=stageSvg.getBoundingClientRect();
+  petalBurst(r.left+r.width*0.5,r.top+r.height*(150/675),30);
+}
+
+/* ================= STORY ENGINE ================= */
+var story={i:0,t:0,playing:false,speed:1,finished:false,started:false,fired:{}};
+var lastNarN=-1,chipFills=[],chipBtns=[];
+function fmtTime(s){
+  s=Math.max(0,Math.round(s));
+  var m=Math.floor(s/60),ss=s%60;
+  return (m<10?"0":"")+m+":"+(ss<10?"0":"")+ss;
+}
+function buildTimeline(){
+  STORY.forEach(function(sc,k){
+    var b=document.createElement("button");
+    b.className="tl-chip";b.type="button";
+    b.setAttribute("aria-label","跳到第"+sc.num+"幕："+sc.title);
+    b.innerHTML='<span class="tl-num">'+sc.num+'</span><span class="tl-name">'+sc.name+'</span><span class="tl-track"><span class="tl-fill"></span></span>';
+    b.addEventListener("click",function(){beginPlayback(k);});
+    timeline.appendChild(b);
+    chipBtns.push(b);chipFills.push(b.querySelector(".tl-fill"));
+  });
+}
+function retrigger(el,cls){el.classList.remove(cls);void el.offsetWidth;el.classList.add(cls);}
+function setScene(i,play){
+  story.i=i;story.t=0;story.fired={};story.finished=false;lastNarN=-1;
+  endCard.classList.remove("show");
+  for(var k=1;k<=5;k++){stageSvg.classList.remove("sc-"+k);}
+  void stageWrap.offsetWidth;
+  stageSvg.classList.add("sc-"+(i+1));
+  story.playing=!!play;
+  stageSvg.classList.toggle("paused",story.started&&!story.playing);
+  var sc=STORY[i];
+  sceneChip.textContent="第"+sc.num+"幕 ・ "+sc.title;
+  sceneCount.textContent="幕 "+(i+1)+" / 5";
+  subOriginal.textContent=sc.original;subVern.textContent=sc.vern;
+  retrigger(subBox,"pop");
+  narScene.textContent="第"+sc.num+"幕 ・ "+sc.name;
+  narOriginal.textContent=sc.original;
+  narVern.textContent="";
+  narTip.textContent=sc.tip;
+  narLink.textContent="注釋・「"+PHRASES[i].title+"」 →";
+  chipBtns.forEach(function(b,k){b.classList.toggle("on",k===i);});
+  if(play&&sc.enter&&sfx[sc.enter]){sfx[sc.enter]();}
+  updatePlayUI();updateHUD();
+}
+function updatePlayUI(){
+  icoPlay.style.display=story.playing?"none":"block";
+  icoPause.style.display=story.playing?"block":"none";
+  btnPlay.setAttribute("aria-label",story.playing?"暫停":"播放");
+  btnPrev.disabled=story.i===0;
+  btnNext.disabled=story.i===STORY.length-1;
+}
+function updateHUD(){
+  var sc=STORY[story.i],p=Math.min(story.t/sc.dur,1);
+  playRing.style.strokeDashoffset=(194.8*(1-p)).toFixed(1);
+  var elapsed=story.t;
+  for(var k=0;k<story.i;k++){elapsed+=STORY[k].dur;}
+  timeLabel.textContent=fmtTime(elapsed)+" / "+fmtTime(TOTAL_DUR);
+  chipFills.forEach(function(f,k){
+    f.style.width=(k<story.i?100:(k===story.i?p*100:0))+"%";
+  });
+  var full=sc.vern;
+  var n=reducedMotion?full.length:Math.min(full.length,Math.floor(p*full.length*1.3));
+  if(n!==lastNarN){narVern.textContent=full.slice(0,n);lastNarN=n;}
+}
+function fireCues(sc){
+  sc.cues.forEach(function(cue,k){
+    if(story.t>=cue.t&&!story.fired[k]){
+      story.fired[k]=true;
+      if(sfx[cue.f])sfx[cue.f]();
+      if(cue.f==="stamp")burstAtSeal();
+    }
+  });
+}
+function beginPlayback(i){
+  story.started=true;ensureAudio();
+  poster.classList.add("hide");
+  setScene(i,true);
+}
+function togglePlay(){
+  if(!story.started){beginPlayback(0);showToast("開演！五幕動畫 ・ 配樂已起");return;}
+  if(story.finished){beginPlayback(0);return;}
+  story.playing=!story.playing;
+  stageSvg.classList.toggle("paused",!story.playing);
+  ensureAudio();updatePlayUI();
+}
+function finishStory(){
+  story.playing=false;story.finished=true;
+  stageSvg.classList.add("paused");
+  endCard.classList.add("show");
+  updatePlayUI();updateHUD();
+  sfx.fanfare();
+}
+btnPlay.addEventListener("click",togglePlay);
+$id("btnStart").addEventListener("click",function(){beginPlayback(0);showToast("開演！五幕動畫 ・ 配樂已起");});
+btnReplay.addEventListener("click",function(){beginPlayback(0);showToast("鑼鼓再起 ・ 從頭演出");});
+$id("btnAgain").addEventListener("click",function(){beginPlayback(0);});
+btnPrev.addEventListener("click",function(){if(story.i>0)beginPlayback(story.i-1);});
+btnNext.addEventListener("click",function(){if(story.i<STORY.length-1)beginPlayback(story.i+1);});
+$id("heroPlay").addEventListener("click",function(){
+  $id("story").scrollIntoView({behavior:reducedMotion?"auto":"smooth"});
+  beginPlayback(0);showToast("開演！五幕動畫 ・ 配樂已起");
+});
+$id("selSpeed").addEventListener("change",function(){
+  story.speed=parseFloat(this.value);
+  stageSvg.style.setProperty("--spd",String(story.speed));
+  if(story.started&&!story.finished){setScene(story.i,story.playing);}
+  showToast("速度 "+this.value+"× ・ 本幕重新演出");
+});
+$id("tglSubs").addEventListener("change",function(){
+  stageWrap.classList.toggle("no-subs",!this.checked);
+});
+narLink.addEventListener("click",function(){
+  selectPhrase(story.i);
+  $id("classic").scrollIntoView({behavior:reducedMotion?"auto":"smooth"});
+});
+document.addEventListener("keydown",function(e){
+  var tag=(e.target&&e.target.tagName)||"";
+  if(tag==="INPUT"||tag==="SELECT"||tag==="TEXTAREA"||tag==="BUTTON"||tag==="A")return;
+  if(e.code==="Space"){e.preventDefault();togglePlay();}
+  else if(e.code==="ArrowRight"){if(story.started&&story.i<STORY.length-1)beginPlayback(story.i+1);}
+  else if(e.code==="ArrowLeft"){if(story.started&&story.i>0)beginPlayback(story.i-1);}
+});
+
+/* ================= CLASSIC ================= */
+var quoteCols=$id("quoteCols"),colBtns=[];
+function buildQuote(){
+  PHRASES.forEach(function(ph,k){
+    var b=document.createElement("button");
+    b.className="q-col";b.type="button";b.textContent=ph.col;
+    b.setAttribute("role","tab");
+    b.setAttribute("aria-label","注釋："+ph.title);
+    b.addEventListener("click",function(){selectPhrase(k);sfx.pop();});
+    quoteCols.appendChild(b);colBtns.push(b);
+  });
+}
+function selectPhrase(k){
+  var ph=PHRASES[k];
+  colBtns.forEach(function(b,j){b.classList.toggle("on",j===k);b.setAttribute("aria-selected",String(j===k));});
+  $id("annIcon").innerHTML=ICONS[ph.icon];
+  $id("annTitle").textContent=ph.title;
+  $id("annZh").textContent=ph.zh;
+  $id("annMean").textContent=ph.mean;
+  $id("annDetail").textContent=ph.detail;
+  $id("annScene").dataset.scene=String(ph.scene);
+}
+$id("annScene").addEventListener("click",function(){
+  var s=parseInt(this.dataset.scene||"0",10);
+  $id("story").scrollIntoView({behavior:reducedMotion?"auto":"smooth"});
+  beginPlayback(s);
+  showToast("演出：第"+STORY[s].num+"幕 ・ "+STORY[s].title);
+});
+$id("btnRecite").addEventListener("click",function(){
+  $id("story").scrollIntoView({behavior:reducedMotion?"auto":"smooth"});
+  beginPlayback(0);showToast("鑼鼓再起 ・ 從頭演出");
+});
+$id("btnCopy").addEventListener("click",function(){
+  function ok(){showToast("已複製原文 ✓");sfx.chime();}
+  function fallback(){
+    var ta=document.createElement("textarea");
+    ta.value=QUOTE_FULL;ta.style.position="fixed";ta.style.opacity="0";
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand("copy");ok();}catch(err){showToast("複製失敗，請手動選取");}
+    document.body.removeChild(ta);
+  }
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(QUOTE_FULL).then(ok,fallback);
+  }else{fallback();}
+});
+
+/* ================= QUIZ ================= */
+var quizState={idx:0,score:0,answered:false,results:[]};
+var quizBox=$id("quizBox"),quizDots=$id("quizDots");
+var QNUM=["一","二","三","四"];
+function renderDots(){
+  quizDots.innerHTML="";
+  for(var k=0;k<QUESTIONS.length;k++){
+    var d=document.createElement("span");
+    d.className="qdot";
+    if(k<quizState.results.length){d.classList.add(quizState.results[k]?"done":"bad");}
+    else if(k===quizState.idx&&quizState.idx<QUESTIONS.length){d.classList.add("cur");}
+    quizDots.appendChild(d);
+  }
+}
+function renderQuestion(){
+  var q=QUESTIONS[quizState.idx];
+  quizState.answered=false;
+  var html='<div class="quiz-q"><span class="qno">第'+QNUM[quizState.idx]+'題</span>'+q.q+'</div><div class="quiz-opts">';
+  q.opts.forEach(function(op,k){
+    html+='<button class="qopt" type="button" data-k="'+k+'"><span class="opt-tag">'+["甲","乙","丙","丁"][k]+'</span>'+op+'</button>';
+  });
+  html+='</div><div class="quiz-why" id="quizWhy"></div><button class="btn btn-p quiz-next" id="quizNext" type="button">'+(quizState.idx<QUESTIONS.length-1?"下一題 →":"看結果 ◆")+'</button>';
+  quizBox.innerHTML=html;
+  Array.prototype.forEach.call(quizBox.querySelectorAll(".qopt"),function(b){
+    b.addEventListener("click",function(){answerQuiz(parseInt(b.dataset.k,10));});
+  });
+  $id("quizNext").addEventListener("click",function(){
+    if(quizState.idx<QUESTIONS.length-1){quizState.idx++;renderDots();renderQuestion();sfx.pop();}
+    else{renderFinal();}
+  });
+  renderDots();
+}
+function answerQuiz(k){
+  if(quizState.answered)return;
+  quizState.answered=true;
+  var q=QUESTIONS[quizState.idx],right=k===q.a;
+  quizState.results.push(right);
+  if(right){quizState.score++;sfx.correct();}else{sfx.wrong();}
+  Array.prototype.forEach.call(quizBox.querySelectorAll(".qopt"),function(b){
+    var bk=parseInt(b.dataset.k,10);
+    b.disabled=true;
+    if(bk===q.a){b.classList.add("right");}
+    else if(bk===k){b.classList.add("wrong");}
+    else{b.classList.add("dim");}
+  });
+  var why=$id("quizWhy");
+  why.innerHTML="<b>"+(right?"答對了！":"再想想～")+"</b> "+q.why;
+  why.classList.add("show");
+  $id("quizNext").classList.add("show");
+  renderDots();
+}
+function renderFinal(){
+  var s=quizState.score,title,msg,seal;
+  if(s===4){title="禮記小狀元";seal="狀元";msg="四題全對！察言觀色、進退有度，你已得「侍坐之禮」的真傳。";}
+  else if(s===3){title="知禮學士";seal="知禮";msg="答對三題，相當出色！再回味一次動畫，狀元印章就在眼前。";}
+  else if(s===2){title="好學書生";seal="好學";msg="答對兩題，已有根基。回去看看注釋，把「撰杖屨」記牢吧。";}
+  else{title="初入門生";seal="入門";msg="別灰心，禮之道貴在溫習。再看一遍五幕動畫，你會豁然開朗。";}
+  quizState.idx=QUESTIONS.length;renderDots();
+  quizBox.innerHTML='<div class="quiz-final"><div class="big-seal">'+seal+'</div><h3>'+title+'</h3><div class="score-line">答對 '+s+' / '+QUESTIONS.length+' 題</div><p>'+msg+'</p><div class="end-btns"><button class="btn btn-p" id="btnQuizAgain" type="button">再挑戰一次</button><a class="btn btn-g" href="#story">回到動畫</a></div></div>';
+  $id("btnQuizAgain").addEventListener("click",function(){
+    quizState={idx:0,score:0,answered:false,results:[]};
+    renderQuestion();sfx.pop();
+  });
+  if(s>=3){
+    sfx.fanfare();
+    var r=quizBox.getBoundingClientRect();
+    petalBurst(r.left+r.width/2,r.top+r.height*0.3,36);
+  }else{sfx.chime();}
+}
+
+/* ================= NAV / REVEAL / MISC ================= */
+var navLinks=document.querySelectorAll(".nav-links a");
+var secObserver=new IntersectionObserver(function(entries){
+  entries.forEach(function(en){
+    if(en.isIntersecting){
+      navLinks.forEach(function(a){a.classList.toggle("on",a.dataset.sec===en.target.id);});
+    }
+  });
+},{rootMargin:"-40% 0px -55% 0px"});
+["story","classic","meaning","quiz"].forEach(function(id){secObserver.observe($id(id));});
+var revealObserver=new IntersectionObserver(function(entries){
+  entries.forEach(function(en){
+    if(en.isIntersecting){en.target.classList.add("in");revealObserver.unobserve(en.target);}
+  });
+},{threshold:0.12});
+Array.prototype.forEach.call(document.querySelectorAll(".reveal"),function(el,k){
+  el.style.transitionDelay=(k%4)*0.08+"s";
+  revealObserver.observe(el);
+});
+var toastTimer=null;
+function showToast(msg){
+  toastEl.textContent=msg;
+  toastEl.classList.add("show");
+  if(toastTimer)clearTimeout(toastTimer);
+  toastTimer=setTimeout(function(){toastEl.classList.remove("show");},2300);
+}
+btnTop.addEventListener("click",function(){window.scrollTo({top:0,behavior:reducedMotion?"auto":"smooth"});});
+
+/* ================= MAIN LOOP ================= */
+var lastFrame=0;
+function mainLoop(ts){
+  var dt=Math.min((ts-lastFrame)/1000,0.05)||0.016;
+  lastFrame=ts;
+  if(story.playing){
+    story.t+=dt*story.speed;
+    var sc=STORY[story.i];
+    fireCues(sc);
+    if(story.t>=sc.dur){
+      if(story.i<STORY.length-1){setScene(story.i+1,true);}
+      else{story.t=sc.dur;finishStory();}
+    }
+    updateHUD();
+  }
+  petalsStep(dt,ts/1000);
+  var sy=window.scrollY||0;
+  if(!reducedMotion&&sy<900){heroArt.style.transform="translateY("+(sy*-0.055).toFixed(1)+"px)";}
+  btnTop.classList.toggle("show",sy>600);
+  requestAnimationFrame(mainLoop);
+}
+
+/* ================= INIT ================= */
+buildTimeline();
+buildQuote();
+selectPhrase(1);
+renderQuestion();
+syncMusicUI();
+setScene(0,false);
+requestAnimationFrame(mainLoop);
+})();
+</script>
+</body>
+</html>
